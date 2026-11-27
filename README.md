@@ -4,11 +4,11 @@ Sitio web estático para presentar a la gerencia el avance de la validación de 
 
 ## Contenido del sitio
 
-- **Resumen:** requerimientos únicos, avance real sin duplicados y avance por área.
+- **Resumen:** anillo de avance real (sin duplicados), indicadores clave y datos destacados.
+- **Análisis:** gráficos interactivos (pendientes por grupo, campos por área, avance por área) y mapa de datos compartidos. Al tocar una barra o segmento se filtra la lista.
 - **Por área:** detalle de Archivo, RTBF, Oficialía de Cumplimiento, Administración de Fincas y Facturación.
 - **Lista definitiva:** campos unificados con filtros por estado, grupo y área, y búsqueda.
-- **Datos compartidos:** campos que usan dos o más áreas.
-- **Prioridades** y **puntos por confirmar** con las áreas.
+- **Prioridades**, **aclaraciones**, **temas por definir** y **glosario**.
 - Descarga del reporte en Word y de la lista definitiva en Excel.
 
 ## Estructura
@@ -18,6 +18,7 @@ index.html                 Página principal
 assets/styles.css          Estilos
 assets/app.js              Lógica (lee data/crm.json)
 data/crm.json              Todos los datos del sitio
+assets/img/                Logos de CrediBanJo y COFINSA
 descargas/                 Reporte Word y lista Excel
 render.yaml                Configuración de Render
 ```

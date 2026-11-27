@@ -52,7 +52,7 @@
        "estado": "Está"
       },
       {
-       "campo": "Cédula jurídica",
+       "campo": "Cédula jurídica del fideicomiso",
        "estado": "No está"
       },
       {
@@ -100,11 +100,11 @@
        "estado": "Está"
       },
       {
-       "campo": "Número de cédula del fideicomiso",
+       "campo": "Cédula jurídica del fideicomiso (asignada por el Banco Central)",
        "estado": "No está"
       },
       {
-       "campo": "Autorizado con poder / Responsable interno",
+       "campo": "Declarante RTBF (autorizado con poder)",
        "estado": "No está"
       },
       {
@@ -244,7 +244,7 @@
      "nombre": "Ficha del fideicomiso",
      "campos": [
       {
-       "campo": "Código del fideicomiso",
+       "campo": "Código del fideicomiso (código de archivo CF, CB)",
        "estado": "Está"
       },
       {
@@ -344,7 +344,7 @@
        "estado": "Está"
       },
       {
-       "campo": "Código de fideicomiso",
+       "campo": "Código del cliente (código fideicomitente / FID)",
        "estado": "No está"
       },
       {
@@ -533,7 +533,7 @@
        "estado": "Está"
       },
       {
-       "campo": "Cédula jurídica / física",
+       "campo": "Identificación del deudor (cédula jurídica / física)",
        "estado": "Está"
       },
       {
@@ -557,7 +557,7 @@
        "estado": "No está"
       },
       {
-       "campo": "Encargado administrativo",
+       "campo": "Encargado de administración del fideicomiso",
        "estado": "No está"
       },
       {
@@ -664,13 +664,14 @@
   },
   {
    "grupo": "Datos del fideicomiso",
-   "campo": "Código del fideicomiso",
+   "campo": "Código del fideicomiso / Código de archivo (CF, CB)",
    "estado": "Está",
    "areas": [
+    "Archivo",
     "Cumplimiento",
-    "Fincas"
+    "Facturación"
    ],
-   "obs": "Está en Cumplimiento; Fincas lo reporta como No está. Confirmar que sea el mismo código y habilitarlo en Fincas"
+   "obs": "Mismo código: Cumplimiento lo llama Código del fideicomiso"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -747,7 +748,7 @@
     "Archivo",
     "RTBF"
    ],
-   "obs": "Archivo: Cédula jurídica; RTBF: Número de cédula del fideicomiso"
+   "obs": "Cédula que asigna el Banco Central para el RTBF. Archivo: Cédula jurídica; RTBF: Número de cédula del fideicomiso"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -760,13 +761,21 @@
   },
   {
    "grupo": "Datos del fideicomiso",
-   "campo": "Responsable interno / Encargado administrativo",
+   "campo": "Declarante RTBF (autorizado con poder)",
    "estado": "Pendiente",
    "areas": [
-    "RTBF",
+    "RTBF"
+   ],
+   "obs": "Persona que hizo la declaración RTBF"
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Encargado de administración del fideicomiso",
+   "estado": "Pendiente",
+   "areas": [
     "Facturación"
    ],
-   "obs": "RTBF: Autorizado con poder / Responsable interno; Facturación: Encargado administrativo. Confirmar si es el mismo rol"
+   "obs": "Facturación: Encargado administrativo"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -798,16 +807,6 @@
   },
   {
    "grupo": "Archivo físico",
-   "campo": "Código de archivo",
-   "estado": "Está",
-   "areas": [
-    "Archivo",
-    "Facturación"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Archivo físico",
    "campo": "Cantidad de tomos",
    "estado": "Pendiente",
    "areas": [
@@ -816,7 +815,7 @@
    "obs": ""
   },
   {
-   "grupo": "Cliente",
+   "grupo": "Partes y contactos",
    "campo": "Partes del fideicomiso y sus roles",
    "estado": "Está",
    "areas": [
@@ -826,14 +825,44 @@
    "obs": "Archivo: Nombre del cliente / Todas las partes"
   },
   {
+   "grupo": "Partes y contactos",
+   "campo": "Teléfonos de la parte",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Fincas"
+   ],
+   "obs": "Se asignan a cada parte (fideicomitente, fideicomisario, fiduciario). Fincas: Teléfono 1, Teléfono 2, Teléfono móvil"
+  },
+  {
+   "grupo": "Partes y contactos",
+   "campo": "Correos electrónicos de la parte",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Fincas"
+   ],
+   "obs": "Se asignan a cada parte. Fincas: Correo electrónico, Otros correos"
+  },
+  {
+   "grupo": "Partes y contactos",
+   "campo": "Dirección de la parte (país, provincia, cantón, exacta)",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": "Se asigna a cada parte"
+  },
+  {
    "grupo": "Cliente",
-   "campo": "Código del cliente",
+   "campo": "Código del cliente (código fideicomitente / FID)",
    "estado": "Pendiente",
    "areas": [
     "Archivo",
-    "Facturación"
+    "Facturación",
+    "Fincas"
    ],
-   "obs": ""
+   "obs": "Fincas lo llamaba Código de fideicomiso"
   },
   {
    "grupo": "Cliente",
@@ -866,42 +895,12 @@
   },
   {
    "grupo": "Fideicomitente",
-   "campo": "Número de identificación (cédula jurídica / física)",
-   "estado": "Está",
-   "areas": [
-    "RTBF",
-    "Facturación"
-   ],
-   "obs": "Facturación: Cédula jurídica / física"
-  },
-  {
-   "grupo": "Fideicomitente",
-   "campo": "Teléfonos",
-   "estado": "Está",
-   "areas": [
-    "RTBF",
-    "Fincas"
-   ],
-   "obs": "Fincas: Teléfono 1, Teléfono 2, Teléfono móvil"
-  },
-  {
-   "grupo": "Fideicomitente",
-   "campo": "Correos electrónicos",
-   "estado": "Está",
-   "areas": [
-    "RTBF",
-    "Fincas"
-   ],
-   "obs": "Fincas: Correo electrónico, Otros correos"
-  },
-  {
-   "grupo": "Fideicomitente",
-   "campo": "Dirección (país, provincia, cantón, exacta)",
+   "campo": "Número de identificación",
    "estado": "Está",
    "areas": [
     "RTBF"
    ],
-   "obs": ""
+   "obs": null
   },
   {
    "grupo": "Fideicomitente",
@@ -941,33 +940,6 @@
   },
   {
    "grupo": "Fideicomisario",
-   "campo": "Teléfono",
-   "estado": "Está",
-   "areas": [
-    "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Fideicomisario",
-   "campo": "Correo electrónico",
-   "estado": "Está",
-   "areas": [
-    "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Fideicomisario",
-   "campo": "Dirección (país, provincia, cantón, exacta)",
-   "estado": "Está",
-   "areas": [
-    "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Fideicomisario",
    "campo": "Representante legal",
    "estado": "Está",
    "areas": [
@@ -988,33 +960,6 @@
   {
    "grupo": "Fiduciario",
    "campo": "Cédula jurídica",
-   "estado": "Está",
-   "areas": [
-    "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Fiduciario",
-   "campo": "Teléfono",
-   "estado": "Está",
-   "areas": [
-    "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Fiduciario",
-   "campo": "Correo electrónico",
-   "estado": "Está",
-   "areas": [
-    "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Fiduciario",
-   "campo": "Dirección (país, provincia, cantón, exacta)",
    "estado": "Está",
    "areas": [
     "RTBF"
@@ -1044,9 +989,10 @@
    "campo": "Identificación del deudor",
    "estado": "Está",
    "areas": [
-    "RTBF"
+    "RTBF",
+    "Facturación"
    ],
-   "obs": ""
+   "obs": "Facturación: Cédula jurídica / física"
   },
   {
    "grupo": "Deudor",
@@ -1548,19 +1494,76 @@
  "confirmar": [
   {
    "tema": "Código del fideicomiso",
-   "detalle": "Está disponible para Cumplimiento, pero Fincas lo reporta como \"No está\". Confirmar que sea el mismo código y habilitarlo en Fincas."
+   "detalle": "Es el mismo Código de archivo (CF, CB) y ya está en el CRM. Lo que Fincas reportaba como \"Código de fideicomiso\" es el Código del cliente (fideicomitente / FID), que está pendiente."
   },
   {
    "tema": "Cédula jurídica / física (Facturación)",
-   "detalle": "Se asumió que es la identificación del fideicomitente (ya existe). Si corresponde a la cédula del fideicomiso, ese campo sigue pendiente."
+   "detalle": "Es la cédula del deudor y ya existe. La cédula jurídica del fideicomiso (asignada por el Banco Central para el RTBF) que piden Archivo y RTBF sigue pendiente."
   },
   {
    "tema": "Responsable interno / Encargado administrativo",
-   "detalle": "Se unificaron \"Autorizado con poder / Responsable interno\" (RTBF) y \"Encargado administrativo\" (Facturación). Confirmar que sean el mismo rol."
+   "detalle": "Son dos campos distintos: en RTBF es la persona que hizo la declaración; en Facturación es el encargado de administración del fideicomiso. Ambos pendientes."
   },
   {
-   "tema": "Contactos de Fincas",
-   "detalle": "Los teléfonos y correos de Fincas se asociaron al fideicomitente. Confirmar a qué parte pertenecen."
+   "tema": "Contactos",
+   "detalle": "Todos los teléfonos, correos y direcciones son el mismo dato: el CRM tiene un apartado de partes y a cada parte se le asignan sus contactos. Ya está."
+  }
+ ],
+ "porDefinir": [
+  {
+   "tema": "Anticipación de las alertas",
+   "area": "Cumplimiento",
+   "detalle": "Definir con cuántos días de anticipación el CRM avisa que vence la información de un cliente."
+  },
+  {
+   "tema": "Campo \"Facturación\"",
+   "area": "Facturación",
+   "detalle": "El nombre no indica qué dato guarda. Falta definir su contenido antes de desarrollarlo."
+  },
+  {
+   "tema": "Presentación RTBF anual",
+   "area": "RTBF",
+   "detalle": "Hoy se llama \"Presentación RTBF 2026\". Conviene un campo por año o por fecha para que no quede obsoleto en 2027."
+  },
+  {
+   "tema": "Nombre y apellido por separado",
+   "area": "Todas",
+   "detalle": "El equipo anotó separar los nombres de las partes en nombre y apellido; todavía no está incluido como requerimiento."
+  },
+  {
+   "tema": "Aprobación de prioridades",
+   "area": "Gerencia",
+   "detalle": "Las prioridades de desarrollo son una propuesta y están pendientes de aprobación."
+  }
+ ],
+ "glosario": [
+  {
+   "termino": "RTBF",
+   "def": "Registro de Transparencia y Beneficiarios Finales, que administra el Banco Central de Costa Rica."
+  },
+  {
+   "termino": "DBI",
+   "def": "Declaración de Bienes Inmuebles ante la municipalidad."
+  },
+  {
+   "termino": "Está",
+   "def": "El campo ya existe en el CRM."
+  },
+  {
+   "termino": "Pendiente",
+   "def": "El campo o funcionalidad hay que agregarlo al CRM."
+  },
+  {
+   "termino": "No aplica",
+   "def": "El área lo usaba, pero no se va a llevar al CRM."
+  },
+  {
+   "termino": "Dato compartido",
+   "def": "Lo usan dos o más áreas; debe existir una sola vez en el CRM y alimentar a todas."
+  },
+  {
+   "termino": "Avance real",
+   "def": "Requerimientos únicos que ya están en el CRM, sobre el total de requerimientos únicos (cada dato contado una sola vez)."
   }
  ]
 }
