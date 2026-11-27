@@ -1,0 +1,1566 @@
+{
+ "titulo": "Reporte de validación de requerimientos del CRM",
+ "empresas": "COFIN S.A. y CREDIBANJO S.A.",
+ "corte": "27 de noviembre de 2026",
+ "reporte": {
+  "total": {
+   "area": "TOTAL",
+   "requeridos": 111,
+   "esta": 70,
+   "noesta": 41,
+   "noaplica": 7,
+   "avance": 63.06
+  },
+  "conFuncionalidades": {
+   "requerimientos": 115,
+   "avance": 60.87
+  }
+ },
+ "areas": [
+  {
+   "nombre": "Archivo",
+   "grupos": [
+    {
+     "nombre": "Control de expedientes",
+     "campos": [
+      {
+       "campo": "Caja",
+       "estado": "Está"
+      },
+      {
+       "campo": "Código de archivo",
+       "estado": "Está"
+      },
+      {
+       "campo": "Entidad bancaria",
+       "estado": "Está"
+      },
+      {
+       "campo": "Expedientes terminados",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del cliente / Todas las partes",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Tipo de fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Cédula jurídica",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fideicomisos activos / Informes mensuales",
+       "estado": "No está"
+      },
+      {
+       "campo": "Cantidad de tomos",
+       "estado": "No está"
+      },
+      {
+       "campo": "Código Cliente",
+       "estado": "No está"
+      }
+     ]
+    }
+   ],
+   "nota": null,
+   "requeridos": 11,
+   "esta": 7,
+   "noesta": 4,
+   "noaplica": 0,
+   "avance": 63.64
+  },
+  {
+   "nombre": "RTBF",
+   "grupos": [
+    {
+     "nombre": "Información general",
+     "campos": [
+      {
+       "campo": "Nombre del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Fecha de inicio",
+       "estado": "Está"
+      },
+      {
+       "campo": "Fecha de finalización",
+       "estado": "Está"
+      },
+      {
+       "campo": "Cuantía",
+       "estado": "Está"
+      },
+      {
+       "campo": "Número de cédula del fideicomiso",
+       "estado": "No está"
+      },
+      {
+       "campo": "Autorizado con poder / Responsable interno",
+       "estado": "No está"
+      },
+      {
+       "campo": "Presentación RTBF 2026",
+       "estado": "No está"
+      },
+      {
+       "campo": "Notario(a)",
+       "estado": "No está"
+      }
+     ]
+    },
+    {
+     "nombre": "Fideicomitentes",
+     "campos": [
+      {
+       "campo": "Tipo de identificación",
+       "estado": "Está"
+      },
+      {
+       "campo": "Número de identificación",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del fideicomitente",
+       "estado": "Está"
+      },
+      {
+       "campo": "Teléfono",
+       "estado": "Está"
+      },
+      {
+       "campo": "Correo electrónico",
+       "estado": "Está"
+      },
+      {
+       "campo": "Dirección (país, provincia, cantón y dirección exacta)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nacionalidad",
+       "estado": "No está"
+      },
+      {
+       "campo": "Representante legal",
+       "estado": "Está"
+      }
+     ]
+    },
+    {
+     "nombre": "Deudores",
+     "campos": [
+      {
+       "campo": "Tipo de documento",
+       "estado": "Está"
+      },
+      {
+       "campo": "Identificación del deudor",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del deudor",
+       "estado": "Está"
+      }
+     ]
+    },
+    {
+     "nombre": "Fideicomisarios",
+     "campos": [
+      {
+       "campo": "Identificación del fideicomisario",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del fideicomisario",
+       "estado": "Está"
+      },
+      {
+       "campo": "Teléfono",
+       "estado": "Está"
+      },
+      {
+       "campo": "Correo electrónico",
+       "estado": "Está"
+      },
+      {
+       "campo": "Dirección (país, provincia, cantón y dirección exacta)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Representante legal",
+       "estado": "Está"
+      }
+     ]
+    },
+    {
+     "nombre": "Fiduciario",
+     "campos": [
+      {
+       "campo": "Nombre del fiduciario",
+       "estado": "Está"
+      },
+      {
+       "campo": "Cédula jurídica",
+       "estado": "Está"
+      },
+      {
+       "campo": "Teléfono",
+       "estado": "Está"
+      },
+      {
+       "campo": "Correo electrónico",
+       "estado": "Está"
+      },
+      {
+       "campo": "Dirección (país, provincia, cantón y dirección exacta)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Representante legal",
+       "estado": "Está"
+      }
+     ]
+    }
+   ],
+   "nota": "Se excluye la información de fiadores; la nacionalidad se conserva únicamente para el fideicomitente.",
+   "requeridos": 31,
+   "esta": 26,
+   "noesta": 5,
+   "noaplica": 0,
+   "avance": 83.87
+  },
+  {
+   "nombre": "Oficialía de Cumplimiento",
+   "grupos": [
+    {
+     "nombre": "Ficha del fideicomiso",
+     "campos": [
+      {
+       "campo": "Código del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Tipo de fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Clasificación (bancario o no bancario)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Todas las partes y sus respectivos roles",
+       "estado": "Está"
+      },
+      {
+       "campo": "Objetivo del fideicomiso",
+       "estado": "No está"
+      },
+      {
+       "campo": "Manejo de efectivo (sí o no)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Nivel de riesgo del cliente",
+       "estado": "No está"
+      },
+      {
+       "campo": "Presentación de documentos de cumplimiento (sí o no)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de presentación de información del cliente",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de vencimiento de la información",
+       "estado": "No está"
+      }
+     ]
+    }
+   ],
+   "nota": "El riesgo lo asigna la Oficialía y solo aplica a administración de recursos. Queda pendiente definir la anticipación de las alertas. Fuente: Requerimientos para la herramienta CRM – Oficialía de Cumplimiento, pp. 1–2.",
+   "requeridos": 10,
+   "esta": 4,
+   "noesta": 6,
+   "noaplica": 0,
+   "avance": 40.0,
+   "funcionalidades": [
+    "Cálculo automático de la fecha de vencimiento",
+    "Alertas automáticas de próximo vencimiento",
+    "Recálculo de vencimiento por cambio de nivel de riesgo",
+    "Exportación a Excel de uno o varios clientes seleccionados"
+   ],
+   "reglas": [
+    {
+     "clasificacion": "Riesgo bajo",
+     "periodicidad": "3 años"
+    },
+    {
+     "clasificacion": "Riesgo moderado",
+     "periodicidad": "2 años"
+    },
+    {
+     "clasificacion": "Riesgo alto",
+     "periodicidad": "1 año"
+    },
+    {
+     "clasificacion": "Garantía, testamentario, custodia o tenencia de bienes",
+     "periodicidad": "3 años"
+    }
+   ]
+  },
+  {
+   "nombre": "Administración de Fincas",
+   "grupos": [
+    {
+     "nombre": "Información del fideicomiso",
+     "campos": [
+      {
+       "campo": "Nombre del fideicomitente",
+       "estado": "Está"
+      },
+      {
+       "campo": "Fideicomitente 2",
+       "estado": "Está"
+      },
+      {
+       "campo": "Fiduciaria",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Entidad bancaria",
+       "estado": "Está"
+      },
+      {
+       "campo": "Código de fideicomiso",
+       "estado": "No está"
+      },
+      {
+       "campo": "Código SAP",
+       "estado": "No aplica"
+      }
+     ]
+    },
+    {
+     "nombre": "Información registral",
+     "campos": [
+      {
+       "campo": "Número de finca",
+       "estado": "Está"
+      },
+      {
+       "campo": "Horizontal",
+       "estado": "Está"
+      },
+      {
+       "campo": "Duplicado",
+       "estado": "Está"
+      },
+      {
+       "campo": "Derecho",
+       "estado": "Está"
+      },
+      {
+       "campo": "Estado de la finca",
+       "estado": "Está"
+      },
+      {
+       "campo": "Valor fiscal",
+       "estado": "Está"
+      },
+      {
+       "campo": "Hipoteca",
+       "estado": "Está"
+      }
+     ]
+    },
+    {
+     "nombre": "Información geográfica y municipal",
+     "campos": [
+      {
+       "campo": "Código de localización municipal",
+       "estado": "Está"
+      },
+      {
+       "campo": "Municipalidad",
+       "estado": "Está"
+      },
+      {
+       "campo": "Provincia",
+       "estado": "Está"
+      },
+      {
+       "campo": "Cantón",
+       "estado": "Está"
+      },
+      {
+       "campo": "Distrito",
+       "estado": "Está"
+      }
+     ]
+    },
+    {
+     "nombre": "Control y seguimiento",
+     "campos": [
+      {
+       "campo": "Identificador U_FinProDer",
+       "estado": "Está"
+      },
+      {
+       "campo": "Fecha de creación",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de actualización",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de presentación",
+       "estado": "No está"
+      },
+      {
+       "campo": "Identificador compuesto (Fecha+Prov+Der+Fiduciaria+Fech Presen)",
+       "estado": "No aplica"
+      }
+     ]
+    },
+    {
+     "nombre": "Declaración de Bienes Inmuebles (DBI)",
+     "campos": [
+      {
+       "campo": "Estado DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha presentada DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Mediante DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Número de documento DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha aprobada DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Valor aprobado DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Próxima DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Seguimiento DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Última gestión DBI",
+       "estado": "No está"
+      },
+      {
+       "campo": "Notas DBI",
+       "estado": "No está"
+      }
+     ]
+    },
+    {
+     "nombre": "Información de contacto",
+     "campos": [
+      {
+       "campo": "Teléfono 1",
+       "estado": "Está"
+      },
+      {
+       "campo": "Teléfono 2",
+       "estado": "Está"
+      },
+      {
+       "campo": "Teléfono móvil",
+       "estado": "Está"
+      },
+      {
+       "campo": "Correo electrónico",
+       "estado": "Está"
+      },
+      {
+       "campo": "Otros correos",
+       "estado": "Está"
+      }
+     ]
+    }
+   ],
+   "nota": null,
+   "requeridos": 37,
+   "esta": 23,
+   "noesta": 14,
+   "noaplica": 2,
+   "avance": 62.16
+  },
+  {
+   "nombre": "Facturación",
+   "grupos": [
+    {
+     "nombre": "Información del cliente y fideicomiso",
+     "campos": [
+      {
+       "campo": "Fideicomitente",
+       "estado": "Está"
+      },
+      {
+       "campo": "Caja",
+       "estado": "Está"
+      },
+      {
+       "campo": "Código de archivo",
+       "estado": "Está"
+      },
+      {
+       "campo": "Cédula jurídica / física",
+       "estado": "Está"
+      },
+      {
+       "campo": "Entidad bancaria",
+       "estado": "Está"
+      },
+      {
+       "campo": "Nombre del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Estado del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "Código del cliente",
+       "estado": "No está"
+      },
+      {
+       "campo": "Código de actividad económica",
+       "estado": "No está"
+      },
+      {
+       "campo": "Encargado administrativo",
+       "estado": "No está"
+      },
+      {
+       "campo": "Código SAP COFIN",
+       "estado": "No aplica"
+      },
+      {
+       "campo": "Cantidad de fideicomisos por SAP",
+       "estado": "No aplica"
+      },
+      {
+       "campo": "Cantidad de fincas activas",
+       "estado": "No aplica"
+      }
+     ]
+    },
+    {
+     "nombre": "Información de facturación",
+     "campos": [
+      {
+       "campo": "Moneda",
+       "estado": "Está"
+      },
+      {
+       "campo": "Monto del expediente (sin IVA)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Periodicidad de facturación",
+       "estado": "Está"
+      },
+      {
+       "campo": "IVA",
+       "estado": "No está"
+      },
+      {
+       "campo": "Monto total (con IVA)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de última factura",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de próxima facturación",
+       "estado": "No está"
+      },
+      {
+       "campo": "Comentario para SAP",
+       "estado": "No está"
+      },
+      {
+       "campo": "Facturación",
+       "estado": "No está"
+      },
+      {
+       "campo": "Cantidad de facturas",
+       "estado": "No aplica"
+      }
+     ]
+    },
+    {
+     "nombre": "Control y seguimiento",
+     "campos": [
+      {
+       "campo": "Comentarios",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de creación (base de facturación)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Fecha de actualización (base de facturación)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Nota Emma / Nota",
+       "estado": "No aplica"
+      }
+     ]
+    }
+   ],
+   "nota": null,
+   "requeridos": 22,
+   "esta": 10,
+   "noesta": 12,
+   "noaplica": 5,
+   "avance": 45.45
+  }
+ ],
+ "lista": [
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Nombre del fideicomiso",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "RTBF",
+    "Fincas",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Código del fideicomiso",
+   "estado": "Está",
+   "areas": [
+    "Cumplimiento",
+    "Fincas"
+   ],
+   "obs": "Está en Cumplimiento; Fincas lo reporta como No está. Confirmar que sea el mismo código y habilitarlo en Fincas"
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Tipo de fideicomiso",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Clasificación (bancario / no bancario)",
+   "estado": "Está",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Estado del fideicomiso (activo / terminado)",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "Facturación"
+   ],
+   "obs": "Archivo: Expedientes terminados"
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Entidad bancaria",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "Fincas",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Fecha de inicio",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Fecha de finalización",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Cuantía",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Cédula jurídica del fideicomiso",
+   "estado": "Pendiente",
+   "areas": [
+    "Archivo",
+    "RTBF"
+   ],
+   "obs": "Archivo: Cédula jurídica; RTBF: Número de cédula del fideicomiso"
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Objetivo del fideicomiso",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Responsable interno / Encargado administrativo",
+   "estado": "Pendiente",
+   "areas": [
+    "RTBF",
+    "Facturación"
+   ],
+   "obs": "RTBF: Autorizado con poder / Responsable interno; Facturación: Encargado administrativo. Confirmar si es el mismo rol"
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Notario(a)",
+   "estado": "Pendiente",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Fideicomisos activos / Informes mensuales",
+   "estado": "Pendiente",
+   "areas": [
+    "Archivo"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Archivo físico",
+   "campo": "Caja",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Archivo físico",
+   "campo": "Código de archivo",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Archivo físico",
+   "campo": "Cantidad de tomos",
+   "estado": "Pendiente",
+   "areas": [
+    "Archivo"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Cliente",
+   "campo": "Partes del fideicomiso y sus roles",
+   "estado": "Está",
+   "areas": [
+    "Archivo",
+    "Cumplimiento"
+   ],
+   "obs": "Archivo: Nombre del cliente / Todas las partes"
+  },
+  {
+   "grupo": "Cliente",
+   "campo": "Código del cliente",
+   "estado": "Pendiente",
+   "areas": [
+    "Archivo",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Cliente",
+   "campo": "Código de actividad económica",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Nombre del fideicomitente",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Fincas",
+    "Facturación"
+   ],
+   "obs": "Fincas también usa Fideicomitente 2 (Está): el CRM debe admitir varios fideicomitentes"
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Tipo de identificación",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Número de identificación (cédula jurídica / física)",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Facturación"
+   ],
+   "obs": "Facturación: Cédula jurídica / física"
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Teléfonos",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Fincas"
+   ],
+   "obs": "Fincas: Teléfono 1, Teléfono 2, Teléfono móvil"
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Correos electrónicos",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Fincas"
+   ],
+   "obs": "Fincas: Correo electrónico, Otros correos"
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Dirección (país, provincia, cantón, exacta)",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Representante legal",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomitente",
+   "campo": "Nacionalidad",
+   "estado": "Pendiente",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": "Solo para el fideicomitente"
+  },
+  {
+   "grupo": "Fideicomisario",
+   "campo": "Identificación",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomisario",
+   "campo": "Nombre",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomisario",
+   "campo": "Teléfono",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomisario",
+   "campo": "Correo electrónico",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomisario",
+   "campo": "Dirección (país, provincia, cantón, exacta)",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fideicomisario",
+   "campo": "Representante legal",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fiduciario",
+   "campo": "Nombre del fiduciario",
+   "estado": "Está",
+   "areas": [
+    "RTBF",
+    "Fincas"
+   ],
+   "obs": "Fincas: Fiduciaria"
+  },
+  {
+   "grupo": "Fiduciario",
+   "campo": "Cédula jurídica",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fiduciario",
+   "campo": "Teléfono",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fiduciario",
+   "campo": "Correo electrónico",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fiduciario",
+   "campo": "Dirección (país, provincia, cantón, exacta)",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fiduciario",
+   "campo": "Representante legal",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Deudor",
+   "campo": "Tipo de documento",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Deudor",
+   "campo": "Identificación del deudor",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Deudor",
+   "campo": "Nombre del deudor",
+   "estado": "Está",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "RTBF",
+   "campo": "Presentación RTBF (año / fecha)",
+   "estado": "Pendiente",
+   "areas": [
+    "RTBF"
+   ],
+   "obs": "Hoy se llama Presentación RTBF 2026; conviene un campo anual genérico"
+  },
+  {
+   "grupo": "Cumplimiento",
+   "campo": "Manejo de efectivo (sí / no)",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Cumplimiento",
+   "campo": "Nivel de riesgo del cliente",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": "Lo asigna la Oficialía; solo aplica a administración de recursos"
+  },
+  {
+   "grupo": "Cumplimiento",
+   "campo": "Presentación de documentos de cumplimiento (sí / no)",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Cumplimiento",
+   "campo": "Fecha de presentación de información del cliente",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Cumplimiento",
+   "campo": "Fecha de vencimiento de la información",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": "Se calcula según el nivel de riesgo (1, 2 o 3 años)"
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Número de finca",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Horizontal",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Duplicado",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Derecho",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Estado de la finca",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Valor fiscal",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Hipoteca",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Código de localización municipal",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Municipalidad",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Provincia",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Cantón",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Distrito",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Identificador U_FinProDer",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Fecha de presentación",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Estado DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Fecha presentada DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Mediante DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Número de documento DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Fecha aprobada DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Valor aprobado DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Próxima DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Seguimiento DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Última gestión DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Notas DBI",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Moneda",
+   "estado": "Está",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Monto del expediente (sin IVA)",
+   "estado": "Está",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Periodicidad de facturación",
+   "estado": "Está",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "IVA",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Monto total (con IVA)",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Fecha de última factura",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Fecha de próxima facturación",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Comentario para SAP",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Facturación",
+   "campo": "Facturación",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": "Nombre del campo poco claro; definir su contenido"
+  },
+  {
+   "grupo": "Trazabilidad",
+   "campo": "Fecha de creación del registro",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Trazabilidad",
+   "campo": "Fecha de actualización del registro",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas",
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Trazabilidad",
+   "campo": "Comentarios",
+   "estado": "Pendiente",
+   "areas": [
+    "Facturación"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Funcionalidad (Cumplimiento)",
+   "campo": "Cálculo automático de la fecha de vencimiento",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Funcionalidad (Cumplimiento)",
+   "campo": "Alertas automáticas de próximo vencimiento",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": "Falta definir la anticipación"
+  },
+  {
+   "grupo": "Funcionalidad (Cumplimiento)",
+   "campo": "Recálculo de vencimiento por cambio de nivel de riesgo",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  },
+  {
+   "grupo": "Funcionalidad (Cumplimiento)",
+   "campo": "Exportación a Excel de uno o varios clientes",
+   "estado": "Pendiente",
+   "areas": [
+    "Cumplimiento"
+   ],
+   "obs": ""
+  }
+ ],
+ "noAplica": [
+  {
+   "campo": "Código SAP / Código SAP COFIN",
+   "areas": "Fincas, Facturación"
+  },
+  {
+   "campo": "Cantidad de fideicomisos por SAP",
+   "areas": "Facturación"
+  },
+  {
+   "campo": "Cantidad de fincas activas",
+   "areas": "Facturación"
+  },
+  {
+   "campo": "Cantidad de facturas",
+   "areas": "Facturación"
+  },
+  {
+   "campo": "Nota Emma / Nota",
+   "areas": "Facturación"
+  },
+  {
+   "campo": "Identificador compuesto (Fecha+Prov+Der+Fiduciaria+Fecha Presen)",
+   "areas": "Fincas"
+  }
+ ],
+ "prioridades": [
+  {
+   "actividad": "Centralización de códigos e identificadores",
+   "prioridad": "Alta"
+  },
+  {
+   "actividad": "Incorporación de cédulas jurídicas",
+   "prioridad": "Alta"
+  },
+  {
+   "actividad": "Campos y alertas de Cumplimiento",
+   "prioridad": "Alta"
+  },
+  {
+   "actividad": "Desarrollo del módulo DBI",
+   "prioridad": "Alta"
+  },
+  {
+   "actividad": "Cálculos y programación de facturación",
+   "prioridad": "Alta"
+  },
+  {
+   "actividad": "Nacionalidad del fideicomitente",
+   "prioridad": "Media"
+  },
+  {
+   "actividad": "Control de fechas y trazabilidad",
+   "prioridad": "Media"
+  },
+  {
+   "actividad": "Campos complementarios de Archivo",
+   "prioridad": "Media"
+  },
+  {
+   "actividad": "Exportación de información",
+   "prioridad": "Media"
+  }
+ ],
+ "conclusion": [
+  "La siguiente etapa debe enfocarse en centralizar los datos compartidos, desarrollar los requerimientos pendientes y validar el funcionamiento con los responsables de cada área. Las prioridades son propuestas pendientes de aprobación. Los porcentajes miden la disponibilidad de los requerimientos evaluados, no el desarrollo integral del CRM."
+ ],
+ "notas": [
+  "Separar los nombres de partes en nombre y apellido.",
+  "Incluir nacionalidad solo al fideicomitente."
+ ],
+ "confirmar": [
+  {
+   "tema": "Código del fideicomiso",
+   "detalle": "Está disponible para Cumplimiento, pero Fincas lo reporta como \"No está\". Confirmar que sea el mismo código y habilitarlo en Fincas."
+  },
+  {
+   "tema": "Cédula jurídica / física (Facturación)",
+   "detalle": "Se asumió que es la identificación del fideicomitente (ya existe). Si corresponde a la cédula del fideicomiso, ese campo sigue pendiente."
+  },
+  {
+   "tema": "Responsable interno / Encargado administrativo",
+   "detalle": "Se unificaron \"Autorizado con poder / Responsable interno\" (RTBF) y \"Encargado administrativo\" (Facturación). Confirmar que sean el mismo rol."
+  },
+  {
+   "tema": "Contactos de Fincas",
+   "detalle": "Los teléfonos y correos de Fincas se asociaron al fideicomitente. Confirmar a qué parte pertenecen."
+  }
+ ]
+}

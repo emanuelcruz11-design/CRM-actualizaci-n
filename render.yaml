@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: crm-validacion-requerimientos
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /data/*
+        name: Cache-Control
+        value: no-cache

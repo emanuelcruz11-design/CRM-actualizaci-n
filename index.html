@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Validación de requerimientos del CRM</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div>
+      <p class="eyebrow" id="empresas">COFIN S.A. y CREDIBANJO S.A.</p>
+      <h1 id="titulo">Validación de requerimientos del CRM</h1>
+      <p class="corte">Corte: <span id="corte"></span></p>
+    </div>
+    <div class="downloads">
+      <a class="btn" href="descargas/Reporte_CRM.docx" download>Reporte (Word)</a>
+      <a class="btn" href="descargas/Lista_definitiva_campos_CRM.xlsx" download>Lista definitiva (Excel)</a>
+    </div>
+  </div>
+  <nav class="tabs wrap" aria-label="Secciones">
+    <a href="#resumen">Resumen</a>
+    <a href="#areas">Por área</a>
+    <a href="#lista">Lista definitiva</a>
+    <a href="#compartidos">Datos compartidos</a>
+    <a href="#prioridades">Prioridades</a>
+    <a href="#confirmar">Por confirmar</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section id="resumen">
+    <h2>Resumen</h2>
+    <p class="lead">Al unificar los campos que se repiten entre áreas, la lista definitiva para el CRM queda en <strong id="k-unicos"></strong> requerimientos únicos.</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Avance por área <span class="muted">(según reporte)</span></h3>
+        <div id="bars"></div>
+        <p class="note">El avance excluye los campos que no aplican. En el reporte cada área cuenta sus campos por separado, por eso un mismo dato puede sumar varias veces.</p>
+      </div>
+      <div class="card">
+        <h3>Reporte por área vs. lista definitiva</h3>
+        <table class="t compact" id="compare"></table>
+        <p class="note">La lista definitiva cuenta cada dato una sola vez e incluye las 4 funcionalidades de Cumplimiento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas">
+    <h2>Detalle por área</h2>
+    <div class="pills" id="area-tabs" role="tablist"></div>
+    <div id="area-body"></div>
+  </section>
+
+  <section id="lista">
+    <h2>Lista definitiva de campos</h2>
+    <div class="filters">
+      <input type="search" id="f-q" placeholder="Buscar campo u observación…" aria-label="Buscar">
+      <select id="f-estado" aria-label="Estado"><option value="">Todos los estados</option><option>Está</option><option>Pendiente</option></select>
+      <select id="f-grupo" aria-label="Grupo"><option value="">Todos los grupos</option></select>
+      <select id="f-area" aria-label="Área"><option value="">Todas las áreas</option></select>
+      <label class="chk"><input type="checkbox" id="f-comp"> Solo compartidos</label>
+    </div>
+    <p class="muted" id="f-count"></p>
+    <div class="scroll"><table class="t" id="tabla-lista"></table></div>
+    <details class="na">
+      <summary>Campos excluidos (no aplican)</summary>
+      <table class="t compact" id="tabla-na"></table>
+    </details>
+  </section>
+
+  <section id="compartidos">
+    <h2>Datos compartidos entre áreas</h2>
+    <p class="lead">Estos datos los usan dos o más áreas: deben existir una sola vez en el CRM y alimentar a todas.</p>
+    <div class="scroll"><table class="t" id="tabla-comp"></table></div>
+  </section>
+
+  <section id="prioridades">
+    <h2>Prioridades propuestas</h2>
+    <div class="grid2">
+      <div class="card"><table class="t compact" id="tabla-prio"></table></div>
+      <div class="card">
+        <h3>Conclusión</h3>
+        <div id="conclusion"></div>
+        <h3>Notas del equipo</h3>
+        <ul id="notas"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="confirmar">
+    <h2>Puntos por confirmar con las áreas</h2>
+    <div class="cards" id="cards-conf"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  Fuente: Reporte de validación de requerimientos del CRM y lista definitiva de campos. Uso interno.
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
