@@ -5,15 +5,15 @@
  "reporte": {
   "total": {
    "area": "TOTAL",
-   "requeridos": 113,
-   "esta": 71,
-   "noesta": 42,
+   "requeridos": 116,
+   "esta": 76,
+   "noesta": 40,
    "noaplica": 7,
-   "avance": 62.83
+   "avance": 65.52
   },
   "conFuncionalidades": {
-   "requerimientos": 117,
-   "avance": 60.68
+   "requerimientos": 120,
+   "avance": 63.33
   }
  },
  "areas": [
@@ -452,8 +452,8 @@
        "estado": "No está"
       },
       {
-       "campo": "Fecha presentada DBI",
-       "estado": "No está"
+       "campo": "Fecha de presentación (DBI)",
+       "estado": "Está"
       },
       {
        "campo": "Mediante DBI",
@@ -472,8 +472,8 @@
        "estado": "No está"
       },
       {
-       "campo": "Próxima DBI",
-       "estado": "No está"
+       "campo": "Fecha próxima declaración (DBI)",
+       "estado": "Está"
       },
       {
        "campo": "Seguimiento DBI",
@@ -486,6 +486,18 @@
       {
        "campo": "Notas DBI",
        "estado": "No está"
+      },
+      {
+       "campo": "Fecha última declaración (DBI)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Documento DBI (archivo adjunto)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Frecuencia de declaraciones",
+       "estado": "Está"
       }
      ]
     },
@@ -516,11 +528,11 @@
     }
    ],
    "nota": null,
-   "requeridos": 39,
-   "esta": 23,
-   "noesta": 16,
+   "requeridos": 42,
+   "esta": 28,
+   "noesta": 14,
    "noaplica": 2,
-   "avance": 58.97
+   "avance": 66.67
   },
   {
    "nombre": "Facturación",
@@ -1207,7 +1219,7 @@
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Campo nuevo; es distinta de la fecha de presentación de la DBI"
   },
   {
    "grupo": "DBI",
@@ -1220,12 +1232,12 @@
   },
   {
    "grupo": "DBI",
-   "campo": "Fecha presentada DBI",
-   "estado": "Pendiente",
+   "campo": "Fecha de presentación (DBI)",
+   "estado": "Está",
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Ya existe en el CRM (Declaración valor fiscal). Antes: Fecha presentada DBI"
   },
   {
    "grupo": "DBI",
@@ -1234,7 +1246,7 @@
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Campo nuevo: registro interno; el documento se adjunta por separado"
   },
   {
    "grupo": "DBI",
@@ -1252,7 +1264,7 @@
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Por confirmar si equivale a Fecha de actualización (CRM)"
   },
   {
    "grupo": "DBI",
@@ -1261,16 +1273,43 @@
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Por confirmar si equivale a Suma monto declarado (CRM)"
   },
   {
    "grupo": "DBI",
-   "campo": "Próxima DBI",
-   "estado": "Pendiente",
+   "campo": "Fecha próxima declaración (DBI)",
+   "estado": "Está",
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Ya existe en el CRM (Declaración valor fiscal). Antes: Próxima DBI"
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Fecha última declaración (DBI)",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": "Ya existe en el CRM (Declaración valor fiscal)"
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Documento DBI (archivo adjunto)",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": "Ya existe en el CRM (Declaración valor fiscal)"
+  },
+  {
+   "grupo": "DBI",
+   "campo": "Frecuencia de declaraciones",
+   "estado": "Está",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": "Ya existe en el CRM (Declaración valor fiscal). Por ejemplo: 3 años"
   },
   {
    "grupo": "DBI",
@@ -1288,7 +1327,7 @@
    "areas": [
     "Fincas"
    ],
-   "obs": ""
+   "obs": "Campo nuevo: última vez que se dio seguimiento a la DBI"
   },
   {
    "grupo": "DBI",
@@ -1511,6 +1550,10 @@
   {
    "tema": "Presentación RTBF",
    "detalle": "Será un campo anual: la declaración se presenta todos los años en abril."
+  },
+  {
+   "tema": "Declaración de Bienes Inmuebles (DBI)",
+   "detalle": "El CRM ya tiene fecha de presentación, fecha próxima y última declaración, documento adjunto y frecuencia. Última gestión, Mediante y la fecha de presentación de Fincas son campos nuevos."
   }
  ],
  "glosario": [
@@ -1550,6 +1593,8 @@
   "Notificación a clientes.",
   "Tareas.",
   "Archivo de pendientes a Manuel.",
-  "Información que se va a cargar: todo lo nuevo y lo terminado."
+  "Información que se va a cargar: todo lo nuevo y lo terminado.",
+  "Confirmar si el \"Valor aprobado DBI\" equivale a la \"Suma monto declarado\" del CRM.",
+  "Confirmar si la \"Fecha aprobada DBI\" equivale a la \"Fecha de actualización\" del CRM."
  ]
 }
