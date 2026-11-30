@@ -1,19 +1,19 @@
 {
  "titulo": "Reporte de validación de requerimientos del CRM",
  "empresas": "COFIN S.A. y CREDIBANJO S.A.",
- "corte": "27 de noviembre de 2026",
+ "corte": "29 de noviembre de 2026",
  "reporte": {
   "total": {
    "area": "TOTAL",
-   "requeridos": 111,
-   "esta": 70,
-   "noesta": 41,
+   "requeridos": 113,
+   "esta": 71,
+   "noesta": 42,
    "noaplica": 7,
-   "avance": 63.06
+   "avance": 62.83
   },
   "conFuncionalidades": {
-   "requerimientos": 115,
-   "avance": 60.87
+   "requerimientos": 117,
+   "avance": 60.68
   }
  },
  "areas": [
@@ -108,7 +108,7 @@
        "estado": "No está"
       },
       {
-       "campo": "Presentación RTBF 2026",
+       "campo": "Presentación RTBF (declaración anual, abril)",
        "estado": "No está"
       },
       {
@@ -230,7 +230,7 @@
      ]
     }
    ],
-   "nota": "Se excluye la información de fiadores; la nacionalidad se conserva únicamente para el fideicomitente.",
+   "nota": "Se excluye la información de fiadores; la nacionalidad se conserva únicamente para el fideicomitente. Nombre y apellidos de las partes van por separado en el CRM; RTBF los necesita así.",
    "requeridos": 31,
    "esta": 26,
    "noesta": 5,
@@ -286,7 +286,7 @@
      ]
     }
    ],
-   "nota": "El riesgo lo asigna la Oficialía y solo aplica a administración de recursos. Queda pendiente definir la anticipación de las alertas. Fuente: Requerimientos para la herramienta CRM – Oficialía de Cumplimiento, pp. 1–2.",
+   "nota": "El riesgo lo asigna la Oficialía y solo aplica a administración de recursos. El periodo de alerta será configurable en el sistema (por ejemplo, 3 meses, 1 año o 5 años).",
    "requeridos": 10,
    "esta": 4,
    "noesta": 6,
@@ -294,7 +294,7 @@
    "avance": 40.0,
    "funcionalidades": [
     "Cálculo automático de la fecha de vencimiento",
-    "Alertas automáticas de próximo vencimiento",
+    "Alertas automáticas de próximo vencimiento (periodo configurable: 3 meses, 1 año, 5 años, etc.)",
     "Recálculo de vencimiento por cambio de nivel de riesgo",
     "Exportación a Excel de uno o varios clientes seleccionados"
    ],
@@ -383,6 +383,14 @@
       {
        "campo": "Hipoteca",
        "estado": "Está"
+      },
+      {
+       "campo": "Número de plano (garantías)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Comentario de escrituras (garantías)",
+       "estado": "No está"
       }
      ]
     },
@@ -508,11 +516,11 @@
     }
    ],
    "nota": null,
-   "requeridos": 37,
+   "requeridos": 39,
    "esta": 23,
-   "noesta": 14,
+   "noesta": 16,
    "noaplica": 2,
-   "avance": 62.16
+   "avance": 58.97
   },
   {
    "nombre": "Facturación",
@@ -557,7 +565,7 @@
        "estado": "No está"
       },
       {
-       "campo": "Encargado de administración del fideicomiso",
+       "campo": "Ejecutivo/a del fideicomiso",
        "estado": "No está"
       },
       {
@@ -610,8 +618,8 @@
        "estado": "No está"
       },
       {
-       "campo": "Facturación",
-       "estado": "No está"
+       "campo": "Tipo de facturación (corporativo / físico)",
+       "estado": "Está"
       },
       {
        "campo": "Cantidad de facturas",
@@ -643,10 +651,10 @@
    ],
    "nota": null,
    "requeridos": 22,
-   "esta": 10,
-   "noesta": 12,
+   "esta": 11,
+   "noesta": 11,
    "noaplica": 5,
-   "avance": 45.45
+   "avance": 50.0
   }
  ],
  "lista": [
@@ -770,7 +778,7 @@
   },
   {
    "grupo": "Datos del fideicomiso",
-   "campo": "Encargado de administración del fideicomiso",
+   "campo": "Ejecutivo/a del fideicomiso",
    "estado": "Pendiente",
    "areas": [
     "Facturación"
@@ -882,7 +890,7 @@
     "Fincas",
     "Facturación"
    ],
-   "obs": "Fincas también usa Fideicomitente 2 (Está): el CRM debe admitir varios fideicomitentes"
+   "obs": "Fincas también usa Fideicomitente 2 (Está): el CRM debe admitir varios fideicomitentes. En el CRM nombre y apellidos van por separado; RTBF los necesita así"
   },
   {
    "grupo": "Fideicomitente",
@@ -936,7 +944,7 @@
    "areas": [
     "RTBF"
    ],
-   "obs": ""
+   "obs": "En el CRM nombre y apellidos van por separado; RTBF los necesita así"
   },
   {
    "grupo": "Fideicomisario",
@@ -1001,16 +1009,16 @@
    "areas": [
     "RTBF"
    ],
-   "obs": ""
+   "obs": "En el CRM nombre y apellidos van por separado; RTBF los necesita así"
   },
   {
    "grupo": "RTBF",
-   "campo": "Presentación RTBF (año / fecha)",
+   "campo": "Presentación RTBF (declaración anual, abril)",
    "estado": "Pendiente",
    "areas": [
     "RTBF"
    ],
-   "obs": "Hoy se llama Presentación RTBF 2026; conviene un campo anual genérico"
+   "obs": "La declaración se presenta todos los años en abril"
   },
   {
    "grupo": "Cumplimiento",
@@ -1173,6 +1181,24 @@
     "Fincas"
    ],
    "obs": ""
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Número de plano",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": "Garantías"
+  },
+  {
+   "grupo": "Fincas",
+   "campo": "Comentario de escrituras",
+   "estado": "Pendiente",
+   "areas": [
+    "Fincas"
+   ],
+   "obs": "Garantías: espacio para comentarios sobre las escrituras"
   },
   {
    "grupo": "Fincas",
@@ -1347,12 +1373,12 @@
   },
   {
    "grupo": "Facturación",
-   "campo": "Facturación",
-   "estado": "Pendiente",
+   "campo": "Tipo de facturación (corporativo / físico)",
+   "estado": "Está",
    "areas": [
     "Facturación"
    ],
-   "obs": "Nombre del campo poco claro; definir su contenido"
+   "obs": "Facturación: campo \"Facturación\""
   },
   {
    "grupo": "Trazabilidad",
@@ -1399,7 +1425,7 @@
    "areas": [
     "Cumplimiento"
    ],
-   "obs": "Falta definir la anticipación"
+   "obs": "El periodo de alerta se configura en el sistema (por ejemplo 3 meses, 1 año o 5 años)"
   },
   {
    "grupo": "Funcionalidad (Cumplimiento)",
@@ -1446,50 +1472,8 @@
    "areas": "Fincas"
   }
  ],
- "prioridades": [
-  {
-   "actividad": "Centralización de códigos e identificadores",
-   "prioridad": "Alta"
-  },
-  {
-   "actividad": "Incorporación de cédulas jurídicas",
-   "prioridad": "Alta"
-  },
-  {
-   "actividad": "Campos y alertas de Cumplimiento",
-   "prioridad": "Alta"
-  },
-  {
-   "actividad": "Desarrollo del módulo DBI",
-   "prioridad": "Alta"
-  },
-  {
-   "actividad": "Cálculos y programación de facturación",
-   "prioridad": "Alta"
-  },
-  {
-   "actividad": "Nacionalidad del fideicomitente",
-   "prioridad": "Media"
-  },
-  {
-   "actividad": "Control de fechas y trazabilidad",
-   "prioridad": "Media"
-  },
-  {
-   "actividad": "Campos complementarios de Archivo",
-   "prioridad": "Media"
-  },
-  {
-   "actividad": "Exportación de información",
-   "prioridad": "Media"
-  }
- ],
  "conclusion": [
-  "La siguiente etapa debe enfocarse en centralizar los datos compartidos, desarrollar los requerimientos pendientes y validar el funcionamiento con los responsables de cada área. Las prioridades son propuestas pendientes de aprobación. Los porcentajes miden la disponibilidad de los requerimientos evaluados, no el desarrollo integral del CRM."
- ],
- "notas": [
-  "Separar los nombres de partes en nombre y apellido.",
-  "Incluir nacionalidad solo al fideicomitente."
+  "La siguiente etapa debe enfocarse en centralizar los datos compartidos, desarrollar los requerimientos pendientes y validar el funcionamiento con los responsables de cada área. El paquete completo de requerimientos pendientes se enviará a Savvy para su desarrollo. Los porcentajes miden la disponibilidad de los requerimientos evaluados, no el desarrollo integral del CRM."
  ],
  "confirmar": [
   {
@@ -1507,33 +1491,26 @@
   {
    "tema": "Contactos",
    "detalle": "Todos los teléfonos, correos y direcciones son el mismo dato: el CRM tiene un apartado de partes y a cada parte se le asignan sus contactos. Ya está."
-  }
- ],
- "porDefinir": [
-  {
-   "tema": "Anticipación de las alertas",
-   "area": "Cumplimiento",
-   "detalle": "Definir con cuántos días de anticipación el CRM avisa que vence la información de un cliente."
   },
   {
-   "tema": "Campo \"Facturación\"",
-   "area": "Facturación",
-   "detalle": "El nombre no indica qué dato guarda. Falta definir su contenido antes de desarrollarlo."
+   "tema": "Ejecutivo/a del fideicomiso",
+   "detalle": "El \"Encargado administrativo\" de Facturación se llamará Ejecutivo/a del fideicomiso."
   },
   {
-   "tema": "Presentación RTBF anual",
-   "area": "RTBF",
-   "detalle": "Hoy se llama \"Presentación RTBF 2026\". Conviene un campo por año o por fecha para que no quede obsoleto en 2027."
+   "tema": "Tipo de facturación",
+   "detalle": "El campo \"Facturación\" indica si es corporativo o físico. Ya está en el CRM."
   },
   {
-   "tema": "Nombre y apellido por separado",
-   "area": "Todas",
-   "detalle": "El equipo anotó separar los nombres de las partes en nombre y apellido; todavía no está incluido como requerimiento."
+   "tema": "Nombre y apellidos",
+   "detalle": "En el CRM ya van por separado. RTBF los necesita así."
   },
   {
-   "tema": "Aprobación de prioridades",
-   "area": "Gerencia",
-   "detalle": "Las prioridades de desarrollo son una propuesta y están pendientes de aprobación."
+   "tema": "Alertas de vencimiento",
+   "detalle": "El periodo de alerta se podrá configurar en el sistema (por ejemplo 3 meses, 1 año o 5 años)."
+  },
+  {
+   "tema": "Presentación RTBF",
+   "detalle": "Será un campo anual: la declaración se presenta todos los años en abril."
   }
  ],
  "glosario": [
@@ -1565,5 +1542,14 @@
    "termino": "Avance real",
    "def": "Requerimientos únicos que ya están en el CRM, sobre el total de requerimientos únicos (cada dato contado una sola vez)."
   }
+ ],
+ "tareas": [
+  "Consecutivo de las cajas y reutilización de cajas.",
+  "Historial de trámites (por ejemplo, poderes), con comentarios.",
+  "Seguimiento: respaldo de la entrega de documentos del Departamento Legal hacia el CRM.",
+  "Notificación a clientes.",
+  "Tareas.",
+  "Archivo de pendientes a Manuel.",
+  "Información que se va a cargar: todo lo nuevo y lo terminado."
  ]
 }

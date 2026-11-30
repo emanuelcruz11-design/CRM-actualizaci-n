@@ -143,3 +143,12 @@ details.na summary{cursor:pointer;color:var(--accent);font-size:14px;margin-bott
 .gloss dt{font-weight:700;color:var(--navy)}
 .gloss dd{margin:2px 0 0;font-size:14px;color:var(--muted)}
 .foot{color:var(--muted);font-size:12px;padding:30px 20px 40px}
+
+/* Imagen del CRM */
+.photo{margin:0;flex:1;min-height:260px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#e9eef3}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+/* Tareas por conversar */
+.tasks{list-style:none;counter-reset:t;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+.tasks li{counter-increment:t;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;font-size:14.5px}
+.tasks li::before{content:counter(t);flex:none;width:26px;height:26px;border-radius:50%;background:#e9f0f7;color:var(--navy);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.conclusion p{margin:0;font-size:15px;line-height:1.6;max-width:900px}

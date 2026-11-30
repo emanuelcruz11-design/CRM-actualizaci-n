@@ -34,8 +34,9 @@
     <a href="#analisis">Análisis</a>
     <a href="#areas">Por área</a>
     <a href="#lista">Lista definitiva</a>
-    <a href="#prioridades">Prioridades</a>
-    <a href="#decisiones">Aclaraciones y por definir</a>
+    <a href="#decisiones">Aclaraciones</a>
+    <a href="#tareas">Tareas por conversar</a>
+    <a href="#conclusion-sec">Conclusión</a>
     <a href="#glosario">Glosario</a>
   </div>
 </nav>
@@ -53,10 +54,9 @@
       </div>
       <div class="hero-side">
         <div class="kpis" id="kpis"></div>
-        <div class="card">
-          <h2 class="card-title">Datos destacados</h2>
-          <ul class="insights" id="insights"></ul>
-        </div>
+        <figure class="photo">
+          <img src="assets/img/crm-fideicomisos.jpg" alt="El CRM de fideicomisos de CrediBanJo en uso" loading="lazy">
+        </figure>
       </div>
     </div>
     <div class="callout">
@@ -119,25 +119,23 @@
     </details>
   </section>
 
-  <!-- PRIORIDADES -->
-  <section id="prioridades">
-    <h2>Prioridades propuestas</h2>
-    <div class="grid2">
-      <div class="card"><table class="t compact" id="tabla-prio"></table></div>
-      <div class="card">
-        <h3 class="card-title">Conclusión</h3>
-        <div id="conclusion"></div>
-      </div>
-    </div>
+  <!-- ACLARACIONES -->
+  <section id="decisiones">
+    <h2>Aclaraciones con las áreas</h2>
+    <div class="cards" id="cards-conf"></div>
   </section>
 
-  <!-- DECISIONES -->
-  <section id="decisiones">
-    <h2>Aclaraciones y temas por definir</h2>
-    <h3 class="sub-h">Aclarado con las áreas</h3>
-    <div class="cards" id="cards-conf"></div>
-    <h3 class="sub-h">Por definir</h3>
-    <div class="cards" id="cards-def"></div>
+  <!-- TAREAS -->
+  <section id="tareas">
+    <h2>Tareas pendientes y temas por conversar</h2>
+    <p class="lead">Temas fuera de la lista de campos que quedan por conversar con el equipo y con Savvy.</p>
+    <ol class="tasks" id="tasks"></ol>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="conclusion-sec">
+    <h2>Conclusión</h2>
+    <div class="card conclusion" id="conclusion"></div>
   </section>
 
   <section id="glosario">

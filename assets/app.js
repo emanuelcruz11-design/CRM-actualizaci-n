@@ -83,20 +83,6 @@
     ['', comp.length, 'Datos compartidos entre áreas'],
   ].map(([c, v, l]) => `<div class="kpi ${c}"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
 
-  // ---------- Datos destacados ----------
-  const byG = g => L.filter(x => g.includes(x.grupo));
-  const dbi = byG(['DBI']);
-  const cum = byG(['Cumplimiento', 'Funcionalidad (Cumplimiento)']);
-  const partes = byG(['Partes y contactos', 'Fideicomitente', 'Fideicomisario', 'Fiduciario', 'Deudor']);
-  const compPend = comp.filter(x => !isOk(x));
-  const fac = byG(['Facturación']);
-  const ins = [
-    [`${dbi.filter(x => !isOk(x)).length}`, `de los ${pend} pendientes son un solo bloque: el <b>módulo de Declaración de Bienes Inmuebles (DBI)</b> de Fincas.`],
-    [`${cum.filter(isOk).length} de ${cum.length}`, `requerimientos de <b>Cumplimiento</b> están listos: faltan sus ${cum.length - 4} campos y las 4 funcionalidades de vencimiento y alertas.`],
-    [`${partes.filter(isOk).length} de ${partes.length}`, `datos de las <b>partes del fideicomiso</b> ya existen; solo falta la nacionalidad del fideicomitente.`],
-    [`${compPend.length}`, `datos que usan varias áreas siguen pendientes, entre ellos la <b>cédula jurídica del fideicomiso</b> y el <b>código del cliente</b>: resolverlos ayuda a varias áreas a la vez.`],
-  ];
-  $('#insights').innerHTML = ins.map(([b, t]) => `<li><span class="big">${b}</span><span class="txt">${t}</span></li>`).join('');
   $('#callout-text').innerHTML = `El reporte cuenta cada campo una vez por área: ${R.conFuncionalidades.requerimientos} requerimientos y ${pct(R.conFuncionalidades.avance)} de avance. Varios datos que ya existen se repiten entre áreas (nombre del fideicomiso, entidad bancaria, contactos de cada parte) y sumaban varias veces. Contando cada dato una sola vez quedan <b>${L.length} requerimientos y ${pct(avance)}</b>.`;
 
   // ---------- Barras horizontales apiladas ----------
@@ -212,10 +198,9 @@
   $('#tabla-na').innerHTML = `<thead><tr><th>Campo</th><th>Áreas</th></tr></thead><tbody>${D.noAplica.map(x => `<tr><td>${esc(x.campo)}</td><td>${esc(x.areas)}</td></tr>`).join('')}</tbody>`;
 
   // ---------- Prioridades, decisiones, glosario ----------
-  $('#tabla-prio').innerHTML = `<thead><tr><th>Actividad</th><th>Prioridad</th></tr></thead><tbody>${D.prioridades.map(p => `<tr><td>${esc(p.actividad)}</td><td><span class="badge ${p.prioridad === 'Alta' ? 'b-alta' : 'b-media'}">${esc(p.prioridad)}</span></td></tr>`).join('')}</tbody>`;
   $('#conclusion').innerHTML = D.conclusion.map(p => `<p>${esc(p)}</p>`).join('');
   $('#cards-conf').innerHTML = D.confirmar.map(c => `<div class="card ok-card"><h4>${esc(c.tema)}</h4><p>${esc(c.detalle)}</p></div>`).join('');
-  $('#cards-def').innerHTML = (D.porDefinir || []).map(c => `<div class="card def-card"><span class="tag">${esc(c.area)}</span><h4>${esc(c.tema)}</h4><p>${esc(c.detalle)}</p></div>`).join('');
+  $('#tasks').innerHTML = (D.tareas || []).map(t => `<li><span>${esc(t)}</span></li>`).join('');
   $('#gloss').innerHTML = (D.glosario || []).map(g => `<div><dt>${esc(g.termino)}</dt><dd>${esc(g.def)}</dd></div>`).join('');
 
   // ---------- Navegación activa ----------
