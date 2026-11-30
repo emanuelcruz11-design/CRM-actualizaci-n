@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta CRM · Versión COFINSA</title>
+<link rel="icon" href="../assets/img/credibanjo.png">
+<link rel="stylesheet" href="propuesta.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="side-brand">
+      <span class="side-logo"><img src="../assets/img/credibanjo.png" alt="CrediBanJo"></span>
+      <div>
+        <div class="side-title">Sistema de Fideicomisos</div>
+        <div class="side-sub">Propuesta COFINSA v2</div>
+      </div>
+    </div>
+    <nav class="side-nav" id="side-nav" aria-label="Módulos del CRM"></nav>
+    <div class="side-foot">
+      <button class="side-link" id="go-savvy" type="button">Resumen para Savvy</button>
+      <a class="side-link" href="../index.html">← Volver al reporte</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="bar">
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Mostrar módulos">☰</button>
+      <div class="crumbs" id="crumbs"></div>
+      <div class="bar-right">
+        <a class="btn-ghost" href="../descargas/Lista_definitiva_campos_CRM_v2_COFINSA.xlsx" download>Lista v2 (Excel)</a>
+      </div>
+    </header>
+
+    <section class="banner">
+      <div>
+        <h1 id="page-title">Propuesta CRM</h1>
+        <p id="page-intro" class="intro"></p>
+      </div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar campos"></div>
+      <p class="tool-note">Prototipo para validar con las áreas y con Savvy. Los datos que se escriben aquí no se guardan.</p>
+    </div>
+
+    <div id="view"></div>
+  </div>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="propuesta.js"></script>
+</body>
+</html>

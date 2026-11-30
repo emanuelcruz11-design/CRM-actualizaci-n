@@ -958,11 +958,11 @@
   {
    "grupo": "Cliente",
    "campo": "Código de actividad económica",
-   "estado": "Pendiente",
+   "estado": "Está",
    "areas": [
     "Facturación"
    ],
-   "obs": ""
+   "obs": "Ya existe en Partes › Información fiscal › Actividad económica. Verificar que guarde el código de Hacienda (verificado el 30-nov)."
   },
   {
    "grupo": "Fideicomitente",
@@ -1468,20 +1468,20 @@
   {
    "grupo": "Facturación",
    "campo": "Fecha de última factura",
-   "estado": "Pendiente",
+   "estado": "Está",
    "areas": [
     "Facturación"
    ],
-   "obs": ""
+   "obs": "Ya existe en el CRM: fecha de emisión de las facturas del fideicomiso (verificado el 30-nov)."
   },
   {
    "grupo": "Facturación",
    "campo": "Fecha de próxima facturación",
-   "estado": "Pendiente",
+   "estado": "Está",
    "areas": [
     "Facturación"
    ],
-   "obs": ""
+   "obs": "Ya existe en el CRM: próxima fecha de cobro del cronograma de facturación (verificado el 30-nov)."
   },
   {
    "grupo": "Facturación",

@@ -1,0 +1,1538 @@
+{
+ "version": "Propuesta COFINSA v2 · 30 de noviembre de 2026",
+ "modulos": [
+  {
+   "id": "fideicomisos",
+   "nombre": "Fideicomisos",
+   "icono": "folder",
+   "intro": "Asistente «Nuevo / Editar fideicomiso». Se conservan los 7 pasos actuales y se agregan dos pasos nuevos: RTBF y Cumplimiento.",
+   "pasos": [
+    {
+     "titulo": "Contrato e información general",
+     "desc": "Identificación del caso, responsables y documentos.",
+     "grupos": [
+      {
+       "titulo": "Identificación del caso",
+       "campos": [
+        {
+         "l": "Nombre del fideicomiso",
+         "t": "text",
+         "s": "r",
+         "req": "Nombre del fideicomiso",
+         "from": "Nombre del caso",
+         "ph": "Ej. Gonzalez-BAC 2026"
+        },
+        {
+         "l": "Número de caso",
+         "t": "text",
+         "s": "e",
+         "note": "Consecutivo del sistema (CRE-2026-xxx).",
+         "ph": "CRE-2026-007"
+        },
+        {
+         "l": "Cédula jurídica del fideicomiso",
+         "t": "text",
+         "s": "n",
+         "req": "Cédula jurídica del fideicomiso",
+         "note": "La asigna el Banco Central para el RTBF.",
+         "ph": "3-110-XXXXXX"
+        },
+        {
+         "l": "Estado",
+         "t": "select",
+         "s": "e",
+         "req": "Estado del fideicomiso",
+         "opts": [
+          "En Revisión",
+          "Activo",
+          "Rechazado",
+          "Finalizado",
+          "Bloqueado"
+         ]
+        },
+        {
+         "l": "Comentarios de estado",
+         "t": "textarea",
+         "s": "n",
+         "req": "Comentarios de estado",
+         "ph": "Ej. proceso concursal, stand by, trámite de firma"
+        },
+        {
+         "l": "Alias",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Tipo de fideicomiso",
+         "t": "select",
+         "s": "r",
+         "req": "Tipo de fideicomiso",
+         "opts": [
+          "Fideicomiso de Garantías con Bienes Inmuebles",
+          "Fideicomiso con Garantía Mobiliaria",
+          "Fideicomiso de Administración de Bienes",
+          "Fideicomiso de Custodia",
+          "Fideicomiso Patrimonial",
+          "Creación de Sociedad",
+          "Escrow",
+          "Mandato"
+         ],
+         "from": "Tipo de contrato"
+        },
+        {
+         "l": "Objetivo del fideicomiso",
+         "t": "textarea",
+         "s": "n",
+         "req": "Objetivo del fideicomiso"
+        }
+       ]
+      },
+      {
+       "titulo": "Responsables",
+       "campos": [
+        {
+         "l": "Clasificación",
+         "t": "select",
+         "s": "r",
+         "req": "Clasificación (bancario / no bancario)",
+         "opts": [
+          "Bancaria",
+          "No Bancaria"
+         ],
+         "from": "Entidad"
+        },
+        {
+         "l": "Entidad bancaria",
+         "t": "select",
+         "s": "r",
+         "req": "Entidad bancaria",
+         "opts": [
+          "BAC Personas",
+          "BAC Corporativo",
+          "Banco Improsa",
+          "Financiera Desyfin",
+          "Banco Cathay",
+          "Banco LAFISE",
+          "Banco Promérica",
+          "BICSA",
+          "Coopenae",
+          "Privanza",
+          "ATI Capital Solutions",
+          "LAAD Americans N.V.",
+          "FONADE",
+          "RASO EDA S.A.",
+          "COOPEANDE NUMERO UNO R.L.",
+          "FIVENCA S.A.",
+          "Banco Popular"
+         ],
+         "from": "Centro de negocios"
+        },
+        {
+         "l": "Abogado",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Notario(a)",
+         "t": "text",
+         "s": "n",
+         "req": "Notario(a)"
+        },
+        {
+         "l": "Ejecutivo/a del fideicomiso",
+         "t": "select",
+         "s": "n",
+         "req": "Ejecutivo/a del fideicomiso",
+         "opts": [
+          "Seleccionar…"
+         ],
+         "note": "Debe alimentar el filtro «oficial» del Dashboard, que hoy muestra «Sin propietario»."
+        },
+        {
+         "l": "Apertura de cuentas bancarias",
+         "t": "yesno",
+         "s": "n",
+         "req": "Apertura de cuentas bancarias (sí / no)",
+         "note": "Activar la tarea automática «Apertura de cuentas bancarias»."
+        }
+       ]
+      },
+      {
+       "titulo": "Documentos",
+       "campos": [
+        {
+         "l": "Contrato firmado",
+         "t": "file",
+         "s": "e"
+        },
+        {
+         "l": "Otros documentos",
+         "t": "file",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Plazos",
+     "desc": "Vigencia del contrato.",
+     "grupos": [
+      {
+       "titulo": "Plazos",
+       "campos": [
+        {
+         "l": "Fecha de inicio",
+         "t": "date",
+         "s": "r",
+         "req": "Fecha de inicio",
+         "from": "Fecha de formalización"
+        },
+        {
+         "l": "Fecha de finalización",
+         "t": "date",
+         "s": "r",
+         "req": "Fecha de finalización",
+         "from": "Fecha de terminación"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Términos económicos",
+     "desc": "Cuantía y honorarios; de aquí sale el cronograma de facturación.",
+     "grupos": [
+      {
+       "titulo": "Cuantía del fideicomiso",
+       "campos": [
+        {
+         "l": "Moneda",
+         "t": "select",
+         "s": "e",
+         "req": "Moneda",
+         "opts": [
+          "₡ Colones",
+          "$ Dólares"
+         ]
+        },
+        {
+         "l": "Cuantía",
+         "t": "money",
+         "s": "e",
+         "req": "Cuantía"
+        }
+       ]
+      },
+      {
+       "titulo": "Honorarios administrativos",
+       "campos": [
+        {
+         "l": "Moneda",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "₡ Colones",
+          "$ Dólares"
+         ]
+        },
+        {
+         "l": "Monto del expediente (sin IVA)",
+         "t": "money",
+         "s": "r",
+         "req": "Monto del expediente (sin IVA)",
+         "from": "Monto"
+        },
+        {
+         "l": "Periodicidad de facturación",
+         "t": "select",
+         "s": "r",
+         "req": "Periodicidad de facturación",
+         "opts": [
+          "Semanal",
+          "Bisemanal",
+          "Mensual",
+          "Bimensual",
+          "Trimestral",
+          "Cuatrimestral",
+          "Semestral",
+          "Anual",
+          "Bi Anual"
+         ],
+         "from": "Recurrencia"
+        }
+       ]
+      },
+      {
+       "titulo": "Honorarios beneficiarios finales",
+       "campos": [
+        {
+         "l": "Moneda",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "₡ Colones",
+          "$ Dólares"
+         ]
+        },
+        {
+         "l": "Monto",
+         "t": "money",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Partes del fideicomiso",
+     "desc": "Quiénes participan y con qué rol. Los datos de cada parte se llenan en el módulo Partes.",
+     "grupos": [
+      {
+       "titulo": "Participantes del contrato",
+       "campos": [
+        {
+         "l": "Fiduciario (automático)",
+         "t": "readonly",
+         "s": "e",
+         "req": "Nombre del fiduciario",
+         "ph": "CREDIBANJO S.A. · ver hallazgo de cédula"
+        },
+        {
+         "l": "Fideicomitente(s)",
+         "t": "parties",
+         "s": "e",
+         "req": [
+          "Nombre del fideicomitente",
+          "Partes del fideicomiso y sus roles"
+         ],
+         "note": "Debe admitir varios fideicomitentes."
+        },
+        {
+         "l": "Fideicomisario(s)",
+         "t": "parties",
+         "s": "e",
+         "req": [
+          "Nombre",
+          "Identificación"
+         ]
+        },
+        {
+         "l": "Deudor(es)",
+         "t": "parties",
+         "s": "e",
+         "req": "Nombre del deudor"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Facturación y notificaciones",
+     "desc": "A quién se le factura y quién recibe notificaciones.",
+     "grupos": [
+      {
+       "titulo": "Facturación",
+       "campos": [
+        {
+         "l": "Parte a facturar",
+         "t": "select",
+         "s": "e",
+         "req": "Tipo de facturación (corporativo / físico)",
+         "opts": [
+          "Seleccionar parte…"
+         ],
+         "note": "Corporativo o físico se toma del tipo de la parte facturada (jurídica / física). Confirmar con Facturación."
+        },
+        {
+         "l": "Partes a notificar",
+         "t": "parties",
+         "s": "e"
+        },
+        {
+         "l": "Personas externas a notificar",
+         "t": "parties",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Garantías",
+     "desc": "Bienes y derechos que respaldan el fideicomiso (ver módulo Garantías).",
+     "grupos": [
+      {
+       "titulo": "Garantías",
+       "campos": [
+        {
+         "l": "Garantías vinculadas",
+         "t": "parties",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Custodia y observaciones",
+     "desc": "Archivo físico.",
+     "grupos": [
+      {
+       "titulo": "Custodia",
+       "campos": [
+        {
+         "l": "Código de archivo (CF / CB)",
+         "t": "text",
+         "s": "r",
+         "req": "Código del fideicomiso / Código de archivo (CF, CB)",
+         "from": "Número de archivo"
+        },
+        {
+         "l": "Caja",
+         "t": "text",
+         "s": "r",
+         "req": "Caja",
+         "from": "Número de caja"
+        },
+        {
+         "l": "Cantidad de tomos",
+         "t": "number",
+         "s": "n",
+         "req": "Cantidad de tomos"
+        },
+        {
+         "l": "Observaciones",
+         "t": "textarea",
+         "s": "c",
+         "req": "Comentarios",
+         "note": "Confirmar si cubre los comentarios de Facturación."
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "RTBF",
+     "desc": "Registro de Transparencia y Beneficiarios Finales (BCCR). Paso nuevo.",
+     "grupos": [
+      {
+       "titulo": "Declaración anual (abril)",
+       "campos": [
+        {
+         "l": "Estado del RTBF",
+         "t": "select",
+         "s": "n",
+         "req": "Estado del RTBF",
+         "opts": [
+          "Inscrito y al día",
+          "Se amplía plazo y se declara",
+          "Asignar nueva cédula jurídica",
+          "Por revisar",
+          "No aplica"
+         ]
+        },
+        {
+         "l": "Año de la declaración",
+         "t": "number",
+         "s": "n",
+         "req": "Presentación RTBF (declaración anual, abril)",
+         "ph": "2027"
+        },
+        {
+         "l": "Fecha de presentación RTBF",
+         "t": "date",
+         "s": "n",
+         "req": "Presentación RTBF (declaración anual, abril)",
+         "note": "La tarea automática «Beneficiarios RTBF» debe activarse con vencimiento en abril."
+        },
+        {
+         "l": "Declarante RTBF (autorizado con poder)",
+         "t": "select",
+         "s": "n",
+         "req": "Declarante RTBF (autorizado con poder)",
+         "opts": [
+          "Seleccionar persona…"
+         ]
+        }
+       ]
+      }
+     ],
+     "s": "n"
+    },
+    {
+     "titulo": "Cumplimiento",
+     "desc": "Oficialía de Cumplimiento. Paso nuevo.",
+     "grupos": [
+      {
+       "titulo": "Fideicomiso",
+       "campos": [
+        {
+         "l": "Manejo de efectivo",
+         "t": "yesno",
+         "s": "n",
+         "req": "Manejo de efectivo (sí / no)"
+        },
+        {
+         "l": "Presentación de documentos de cumplimiento",
+         "t": "yesno",
+         "s": "n",
+         "req": "Presentación de documentos de cumplimiento (sí / no)"
+        }
+       ]
+      },
+      {
+       "titulo": "Información del cliente (se guarda en la parte)",
+       "campos": [
+        {
+         "l": "Nivel de riesgo del cliente",
+         "t": "select",
+         "s": "n",
+         "req": "Nivel de riesgo del cliente",
+         "opts": [
+          "Seleccionar…",
+          "Alto (1 año)",
+          "Medio (2 años)",
+          "Bajo (3 años)"
+         ],
+         "note": "Lo asigna la Oficialía; solo aplica a administración de recursos. Equivalencia riesgo → años por confirmar."
+        },
+        {
+         "l": "Fecha de presentación de información del cliente",
+         "t": "date",
+         "s": "n",
+         "req": "Fecha de presentación de información del cliente"
+        },
+        {
+         "l": "Fecha de vencimiento de la información",
+         "t": "calc",
+         "s": "n",
+         "req": [
+          "Fecha de vencimiento de la información",
+          "Cálculo automático de la fecha de vencimiento",
+          "Recálculo de vencimiento por cambio de nivel de riesgo"
+         ],
+         "note": "Se calcula sola y se recalcula al cambiar el nivel de riesgo."
+        },
+        {
+         "l": "Aviso antes del vencimiento",
+         "t": "select",
+         "s": "n",
+         "req": "Alertas automáticas de próximo vencimiento",
+         "opts": [
+          "3 meses",
+          "1 año",
+          "5 años"
+         ]
+        }
+       ]
+      }
+     ],
+     "s": "n"
+    }
+   ],
+   "ficha": {
+    "titulo": "Ficha del fideicomiso (datos que el CRM ya calcula)",
+    "campos": [
+     {
+      "l": "Fecha de última factura",
+      "t": "readonly",
+      "s": "r",
+      "req": "Fecha de última factura",
+      "from": "Pestaña Facturación › facturas emitidas",
+      "ph": "29 de octubre de 2026"
+     },
+     {
+      "l": "Fecha de próxima facturación",
+      "t": "readonly",
+      "s": "r",
+      "req": "Fecha de próxima facturación",
+      "from": "Pestaña Facturación › próxima fecha de cobro",
+      "ph": "23 de diciembre de 2026"
+     },
+     {
+      "l": "Fecha de creación del registro",
+      "t": "readonly",
+      "s": "n",
+      "req": "Fecha de creación del registro",
+      "from": "Pestaña Cronología",
+      "ph": "23 de octubre de 2026"
+     },
+     {
+      "l": "Fecha de actualización del registro",
+      "t": "readonly",
+      "s": "n",
+      "req": "Fecha de actualización del registro",
+      "from": "Pestaña Cronología",
+      "ph": "29 de noviembre de 2026"
+     }
+    ],
+    "desc": "Hoy viven dentro de las pestañas Facturación y Cronología; se piden visibles en la ficha, en el listado y en la exportación."
+   }
+  },
+  {
+   "id": "partes",
+   "nombre": "Partes",
+   "icono": "users",
+   "intro": "Formulario «Nueva parte». A cada parte se le asignan sus contactos; sirve para fideicomitentes, fideicomisarios, fiduciarios y deudores.",
+   "pasos": [
+    {
+     "titulo": "Persona física",
+     "desc": "Formulario cuando el tipo de parte es Persona Física.",
+     "grupos": [
+      {
+       "titulo": "Identificación",
+       "campos": [
+        {
+         "l": "Tipo de identificación",
+         "t": "select",
+         "s": "e",
+         "req": "Tipo de identificación",
+         "opts": [
+          "Cédula Física",
+          "Cédula Jurídica",
+          "DIMEX",
+          "Extranjero",
+          "NITE"
+         ]
+        },
+        {
+         "l": "Número de identificación",
+         "t": "text",
+         "s": "e",
+         "req": "Número de identificación",
+         "ph": "X-XXXX-XXXX"
+        },
+        {
+         "l": "Código del cliente (FID)",
+         "t": "text",
+         "s": "n",
+         "req": "Código del cliente (código fideicomitente / FID)",
+         "note": "Se hereda a todos los fideicomisos de la parte."
+        }
+       ]
+      },
+      {
+       "titulo": "Datos generales",
+       "campos": [
+        {
+         "l": "Nombre",
+         "t": "text",
+         "s": "e",
+         "req": "Nombre"
+        },
+        {
+         "l": "Apellidos",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Fecha de nacimiento",
+         "t": "date",
+         "s": "e"
+        },
+        {
+         "l": "Estado civil",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Profesión",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Nacionalidad",
+         "t": "select",
+         "s": "n",
+         "req": "Nacionalidad",
+         "opts": [
+          "Costarricense",
+          "Otra…"
+         ]
+        }
+       ]
+      },
+      {
+       "titulo": "Contacto",
+       "campos": [
+        {
+         "l": "Teléfono",
+         "t": "text",
+         "s": "e",
+         "req": "Teléfonos de la parte"
+        },
+        {
+         "l": "Móvil",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Correo electrónico",
+         "t": "text",
+         "s": "e",
+         "req": "Correos electrónicos de la parte"
+        },
+        {
+         "l": "Email secundario",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Email terciario",
+         "t": "text",
+         "s": "e"
+        }
+       ]
+      },
+      {
+       "titulo": "Ubicación",
+       "campos": [
+        {
+         "l": "País",
+         "t": "select",
+         "s": "n",
+         "req": "Dirección de la parte (país, provincia, cantón, exacta)",
+         "opts": [
+          "Costa Rica",
+          "Otro…"
+         ]
+        },
+        {
+         "l": "Provincia",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "San José",
+          "Alajuela",
+          "Cartago",
+          "Heredia",
+          "Guanacaste",
+          "Puntarenas",
+          "Limón"
+         ]
+        },
+        {
+         "l": "Cantón",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Distrito",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Dirección exacta",
+         "t": "textarea",
+         "s": "e"
+        }
+       ]
+      },
+      {
+       "titulo": "Información fiscal",
+       "campos": [
+        {
+         "l": "Actividad económica",
+         "t": "text",
+         "s": "c",
+         "req": "Código de actividad económica",
+         "note": "Verificar que guarde el código de Hacienda."
+        },
+        {
+         "l": "Régimen tributario",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Parte exonerada",
+         "t": "yesno",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Persona jurídica",
+     "desc": "Formulario cuando el tipo de parte es Persona Jurídica.",
+     "grupos": [
+      {
+       "titulo": "Identificación",
+       "campos": [
+        {
+         "l": "Tipo de identificación",
+         "t": "select",
+         "s": "e",
+         "req": "Tipo de documento",
+         "opts": [
+          "Cédula Física",
+          "Cédula Jurídica",
+          "DIMEX",
+          "Extranjero",
+          "NITE"
+         ]
+        },
+        {
+         "l": "Cédula jurídica",
+         "t": "text",
+         "s": "e",
+         "req": "Cédula jurídica",
+         "ph": "X-XXX-XXXXXX"
+        },
+        {
+         "l": "Código del cliente (FID)",
+         "t": "text",
+         "s": "n",
+         "req": "Código del cliente (código fideicomitente / FID)"
+        }
+       ]
+      },
+      {
+       "titulo": "Datos de la empresa",
+       "campos": [
+        {
+         "l": "Nombre o razón social",
+         "t": "text",
+         "s": "e",
+         "req": "Nombre del fideicomitente"
+        },
+        {
+         "l": "Teléfono de la empresa",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Móvil de la empresa",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Correo de la empresa",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Email secundario",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Email terciario",
+         "t": "text",
+         "s": "e"
+        }
+       ]
+      },
+      {
+       "titulo": "Ubicación de la empresa",
+       "campos": [
+        {
+         "l": "País",
+         "t": "select",
+         "s": "n",
+         "req": "Dirección de la parte (país, provincia, cantón, exacta)",
+         "opts": [
+          "Costa Rica",
+          "Otro…"
+         ]
+        },
+        {
+         "l": "Provincia",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "San José",
+          "Alajuela",
+          "Cartago",
+          "Heredia",
+          "Guanacaste",
+          "Puntarenas",
+          "Limón"
+         ]
+        },
+        {
+         "l": "Cantón",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Distrito",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Dirección exacta",
+         "t": "textarea",
+         "s": "e"
+        }
+       ]
+      },
+      {
+       "titulo": "Representante legal",
+       "campos": [
+        {
+         "l": "Nombre",
+         "t": "text",
+         "s": "e",
+         "req": "Representante legal"
+        },
+        {
+         "l": "Apellidos",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Tipo de identificación",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "Cédula Física",
+          "Cédula Jurídica",
+          "DIMEX",
+          "Extranjero",
+          "NITE"
+         ]
+        },
+        {
+         "l": "Número de cédula",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Correo del representante",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Teléfono del representante",
+         "t": "text",
+         "s": "e"
+        }
+       ]
+      },
+      {
+       "titulo": "Información fiscal",
+       "campos": [
+        {
+         "l": "Actividad económica",
+         "t": "text",
+         "s": "c",
+         "req": "Código de actividad económica"
+        },
+        {
+         "l": "Régimen tributario",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Parte exonerada",
+         "t": "yesno",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    }
+   ],
+   "acciones": [
+    {
+     "l": "Exportar a Excel (uno o varios clientes)",
+     "s": "n",
+     "req": "Exportación a Excel de uno o varios clientes"
+    }
+   ]
+  },
+  {
+   "id": "garantias",
+   "nombre": "Garantías",
+   "icono": "shield",
+   "intro": "Asistente de garantía para bien inmueble (finca). Se conservan los pasos actuales; el bloque DBI crece con los campos de Administración de Fincas.",
+   "pasos": [
+    {
+     "titulo": "Clasificación",
+     "desc": "Tipo de bien y estado.",
+     "grupos": [
+      {
+       "titulo": "Clasificación",
+       "campos": [
+        {
+         "l": "Tipo de garantía",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "Bienes Inmuebles",
+          "Bienes Muebles",
+          "Acciones",
+          "CDP's",
+          "Contratos",
+          "Facturas",
+          "Garantías Mobiliarias",
+          "Inventarios",
+          "Pagarés",
+          "Otros"
+         ]
+        },
+        {
+         "l": "Estado de la finca",
+         "t": "select",
+         "s": "r",
+         "req": "Estado de la finca",
+         "opts": [
+          "Activa",
+          "Liberada"
+         ],
+         "from": "Estado"
+        },
+        {
+         "l": "Descripción",
+         "t": "textarea",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Valoración y custodia",
+     "desc": "Valor y custodia del documento.",
+     "grupos": [
+      {
+       "titulo": "Valoración",
+       "campos": [
+        {
+         "l": "Moneda",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "₡ Colones",
+          "$ Dólares"
+         ]
+        },
+        {
+         "l": "Valor de garantía",
+         "t": "money",
+         "s": "c",
+         "req": "Valor fiscal",
+         "note": "Confirmar si el valor fiscal es este o «Suma monto declarado»."
+        },
+        {
+         "l": "Código archivo",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Número de custodia",
+         "t": "text",
+         "s": "e"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Detalle específico",
+     "desc": "Datos registrales y municipales de la finca.",
+     "grupos": [
+      {
+       "titulo": "Datos registrales",
+       "campos": [
+        {
+         "l": "Identificador ProFinDer",
+         "t": "readonly",
+         "s": "e",
+         "req": "Identificador U_FinProDer",
+         "ph": "1-224142-000"
+        },
+        {
+         "l": "Número de finca",
+         "t": "text",
+         "s": "e",
+         "req": "Número de finca"
+        },
+        {
+         "l": "Derecho",
+         "t": "text",
+         "s": "e",
+         "req": "Derecho"
+        },
+        {
+         "l": "Duplicado",
+         "t": "text",
+         "s": "e",
+         "req": "Duplicado"
+        },
+        {
+         "l": "Horizontal",
+         "t": "text",
+         "s": "e",
+         "req": "Horizontal"
+        },
+        {
+         "l": "Número de plano",
+         "t": "text",
+         "s": "n",
+         "req": "Número de plano"
+        },
+        {
+         "l": "Gravámenes",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Hipoteca",
+         "t": "text",
+         "s": "e",
+         "req": "Hipoteca"
+        },
+        {
+         "l": "Anotaciones",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Comentario de escrituras",
+         "t": "textarea",
+         "s": "n",
+         "req": "Comentario de escrituras"
+        },
+        {
+         "l": "Fecha de presentación (Registro)",
+         "t": "date",
+         "s": "n",
+         "req": "Fecha de presentación",
+         "note": "Nombre distinto para no confundirla con la fecha de presentación de la DBI. Confirmar con Fincas a qué presentación corresponde."
+        }
+       ]
+      },
+      {
+       "titulo": "Ubicación",
+       "campos": [
+        {
+         "l": "Provincia",
+         "t": "select",
+         "s": "e",
+         "req": "Provincia",
+         "opts": [
+          "San José",
+          "Alajuela",
+          "Cartago",
+          "Heredia",
+          "Guanacaste",
+          "Puntarenas",
+          "Limón"
+         ]
+        },
+        {
+         "l": "Cantón",
+         "t": "text",
+         "s": "e",
+         "req": "Cantón"
+        },
+        {
+         "l": "Distrito",
+         "t": "text",
+         "s": "e",
+         "req": "Distrito"
+        },
+        {
+         "l": "Dirección de la finca",
+         "t": "textarea",
+         "s": "e"
+        },
+        {
+         "l": "Municipalidad",
+         "t": "text",
+         "s": "e",
+         "req": "Municipalidad"
+        },
+        {
+         "l": "Código LOC municipal",
+         "t": "text",
+         "s": "e",
+         "req": "Código de localización municipal"
+        }
+       ]
+      },
+      {
+       "titulo": "Declaración de Bienes Inmuebles (DBI)",
+       "campos": [
+        {
+         "l": "Estado DBI",
+         "t": "select",
+         "s": "n",
+         "req": "Estado DBI",
+         "opts": [
+          "Al día",
+          "Por presentar",
+          "Presentada",
+          "Aprobada",
+          "Vencida"
+         ],
+         "note": "Valores sugeridos, por confirmar con Fincas."
+        },
+        {
+         "l": "Fecha de presentación (DBI)",
+         "t": "date",
+         "s": "e",
+         "req": "Fecha de presentación (DBI)"
+        },
+        {
+         "l": "Mediante DBI",
+         "t": "text",
+         "s": "n",
+         "req": "Mediante DBI"
+        },
+        {
+         "l": "Número de documento DBI",
+         "t": "text",
+         "s": "n",
+         "req": "Número de documento DBI"
+        },
+        {
+         "l": "Fecha aprobada DBI",
+         "t": "date",
+         "s": "c",
+         "req": "Fecha aprobada DBI",
+         "from": "¿Fecha de Actualización?"
+        },
+        {
+         "l": "Valor aprobado DBI",
+         "t": "money",
+         "s": "c",
+         "req": "Valor aprobado DBI",
+         "from": "¿Suma monto declarado?"
+        },
+        {
+         "l": "Fecha última declaración",
+         "t": "date",
+         "s": "e",
+         "req": "Fecha última declaración (DBI)"
+        },
+        {
+         "l": "Fecha próxima declaración",
+         "t": "date",
+         "s": "e",
+         "req": "Fecha próxima declaración (DBI)"
+        },
+        {
+         "l": "Frecuencia de declaraciones",
+         "t": "select",
+         "s": "e",
+         "req": "Frecuencia de declaraciones",
+         "opts": [
+          "3 años",
+          "5 años"
+         ]
+        },
+        {
+         "l": "Documento DBI",
+         "t": "file",
+         "s": "e",
+         "req": "Documento DBI (archivo adjunto)"
+        },
+        {
+         "l": "Seguimiento DBI",
+         "t": "textarea",
+         "s": "n",
+         "req": "Seguimiento DBI"
+        },
+        {
+         "l": "Última gestión DBI",
+         "t": "date",
+         "s": "n",
+         "req": "Última gestión DBI",
+         "note": "Puede actualizarse sola al cerrar una tarea automática de DBI."
+        },
+        {
+         "l": "Notas DBI",
+         "t": "textarea",
+         "s": "n",
+         "req": "Notas DBI"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    },
+    {
+     "titulo": "Revisión",
+     "desc": "Resumen antes de guardar.",
+     "grupos": [
+      {
+       "titulo": "Revisión",
+       "campos": [
+        {
+         "l": "Revisión de los datos",
+         "t": "readonly",
+         "s": "e",
+         "ph": "Resumen de la garantía"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    }
+   ]
+  },
+  {
+   "id": "facturas",
+   "nombre": "Facturas",
+   "icono": "receipt",
+   "intro": "Formulario «Nueva factura». Se agrega el comentario que viaja a SAP.",
+   "pasos": [
+    {
+     "titulo": "Nueva factura",
+     "desc": "Cliente, documento, servicios y totales.",
+     "grupos": [
+      {
+       "titulo": "Cliente y fideicomiso",
+       "campos": [
+        {
+         "l": "Fideicomiso",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "Buscar fideicomiso…"
+         ]
+        },
+        {
+         "l": "Parte facturada",
+         "t": "select",
+         "s": "e",
+         "req": "Identificación del deudor",
+         "opts": [
+          "Buscar parte…"
+         ]
+        }
+       ]
+      },
+      {
+       "titulo": "Documento",
+       "campos": [
+        {
+         "l": "Nº factura",
+         "t": "text",
+         "s": "e"
+        },
+        {
+         "l": "Estado",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "Borrador",
+          "Emitida",
+          "Anulada"
+         ]
+        },
+        {
+         "l": "Fecha emisión",
+         "t": "date",
+         "s": "e"
+        },
+        {
+         "l": "Fecha vencimiento",
+         "t": "date",
+         "s": "e"
+        },
+        {
+         "l": "Concepto",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "Honorarios",
+          "Comisión de administración",
+          "Honorarios beneficiarios finales",
+          "Gastos legales",
+          "Otros"
+         ]
+        }
+       ]
+      },
+      {
+       "titulo": "Totales",
+       "campos": [
+        {
+         "l": "Moneda",
+         "t": "select",
+         "s": "e",
+         "opts": [
+          "₡ Colones",
+          "$ Dólares"
+         ]
+        },
+        {
+         "l": "Subtotal",
+         "t": "money",
+         "s": "e"
+        },
+        {
+         "l": "IVA",
+         "t": "money",
+         "s": "e",
+         "req": "IVA"
+        },
+        {
+         "l": "Total",
+         "t": "money",
+         "s": "e",
+         "req": "Monto total (con IVA)"
+        }
+       ]
+      },
+      {
+       "titulo": "Notas",
+       "campos": [
+        {
+         "l": "Notas",
+         "t": "textarea",
+         "s": "e"
+        },
+        {
+         "l": "Comentario para SAP",
+         "t": "textarea",
+         "s": "n",
+         "req": "Comentario para SAP"
+        }
+       ]
+      }
+     ],
+     "s": "e"
+    }
+   ]
+  },
+  {
+   "id": "tareas",
+   "nombre": "Tareas",
+   "icono": "check",
+   "intro": "Tareas automáticas (plantillas). No se piden campos nuevos aquí, sino activar plantillas y crear una para Cumplimiento.",
+   "plantillas": [
+    {
+     "n": "Beneficiarios RTBF",
+     "ambito": "Todos los fideicomisos",
+     "disp": "Anual, por addendum y al cierre",
+     "per": "Anual",
+     "hoy": "Inactiva · sin responsable",
+     "prop": "Activar con vencimiento en abril y asignar responsable de RTBF.",
+     "s": "r",
+     "req": "Presentación RTBF (declaración anual, abril)"
+    },
+    {
+     "n": "Apertura de cuentas bancarias",
+     "ambito": "Fideicomisos de Administración de Bienes",
+     "disp": "Al crear el fideicomiso",
+     "per": "Única",
+     "hoy": "Inactiva · sin responsable",
+     "prop": "Activar y enlazar con el campo Sí/No del fideicomiso.",
+     "s": "r",
+     "req": "Apertura de cuentas bancarias (sí / no)"
+    },
+    {
+     "n": "Vencimiento de información de cumplimiento",
+     "ambito": "Partes con nivel de riesgo",
+     "disp": "Según fecha de vencimiento de la información",
+     "per": "1, 2 o 3 años",
+     "hoy": "No existe",
+     "prop": "Plantilla nueva con aviso configurable (3 meses, 1 año o 5 años). Los recordatorios actuales llegan solo hasta 30 días.",
+     "s": "n",
+     "req": "Alertas automáticas de próximo vencimiento"
+    },
+    {
+     "n": "Realizar Declaración de Valor Fiscal",
+     "ambito": "Garantías de bien inmueble",
+     "disp": "Tras llenar el formulario",
+     "per": "Ciclo 3 o 5 años",
+     "hoy": "Inactiva · sin responsable",
+     "prop": "Activar y que al cerrarla actualice «Última gestión DBI».",
+     "s": "r",
+     "req": "Seguimiento DBI"
+    },
+    {
+     "n": "Notificar / Llenar / Actualizar Declaración de Valor Fiscal",
+     "ambito": "Garantías de bien inmueble",
+     "disp": "Según fechas de declaración",
+     "per": "Ciclo 3 o 5 años",
+     "hoy": "Activas",
+     "prop": "Sin cambios.",
+     "s": "e"
+    }
+   ]
+  }
+ ],
+ "sinCambios": [
+  {
+   "id": "dashboard",
+   "nombre": "Dashboard",
+   "icono": "grid",
+   "nota": "Usará el nuevo campo «Ejecutivo/a del fideicomiso» para el gráfico y el filtro por oficial."
+  },
+  {
+   "id": "addendums",
+   "nombre": "Addendums",
+   "icono": "file",
+   "nota": "Sin cambios de campos. Un addendum debería disparar la revisión del RTBF (la plantilla ya lo contempla)."
+  },
+  {
+   "id": "obligaciones",
+   "nombre": "Oblig. municipales",
+   "icono": "building",
+   "nota": "Sin cambios de campos. Hay registros con Loc. municipal «PENDIENTE»."
+  },
+  {
+   "id": "notas",
+   "nombre": "Notas de cobro",
+   "icono": "note",
+   "nota": "Sin cambios de campos."
+  },
+  {
+   "id": "recibos",
+   "nombre": "Recibos de dinero",
+   "icono": "cash",
+   "nota": "Sin cambios de campos."
+  },
+  {
+   "id": "pagos",
+   "nombre": "Pagos de dinero",
+   "icono": "send",
+   "nota": "Sin cambios de campos."
+  },
+  {
+   "id": "cobros",
+   "nombre": "Centro de cobros",
+   "icono": "pie",
+   "nota": "Sin cambios de campos."
+  },
+  {
+   "id": "asientos",
+   "nombre": "Asientos contables",
+   "icono": "book",
+   "nota": "Sin cambios de campos (fuera del alcance de esta validación)."
+  }
+ ],
+ "orden": [
+  "dashboard",
+  "fideicomisos",
+  "garantias",
+  "partes",
+  "addendums",
+  "tareas",
+  "obligaciones",
+  "notas",
+  "recibos",
+  "pagos",
+  "cobros",
+  "facturas",
+  "asientos"
+ ]
+}
