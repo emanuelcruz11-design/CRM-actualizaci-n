@@ -25,6 +25,8 @@ body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans
 .downloads{display:flex;gap:8px;flex-wrap:wrap}
 .btn{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);padding:7px 12px;border-radius:6px;font-size:13px}
 .btn:hover{background:rgba(255,255,255,.12)}
+.btn-solid{background:#2d7658;border-color:#2d7658;font-weight:600}.btn-solid:hover{background:#24614a}
+.tabs a.tab-ext{color:#f3c77a}
 .tabs{position:sticky;top:0;z-index:10;background:var(--navy);box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .tabs-inner{display:flex;gap:2px;overflow-x:auto}
 .tabs a{color:#d6e2ee;text-decoration:none;padding:12px 12px;font-size:14px;border-bottom:3px solid transparent;white-space:nowrap}

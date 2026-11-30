@@ -1201,18 +1201,18 @@
          "req": "Número de documento DBI"
         },
         {
-         "l": "Fecha aprobada DBI",
+         "l": "Fecha de actualización",
          "t": "date",
-         "s": "c",
-         "req": "Fecha aprobada DBI",
-         "from": "¿Fecha de Actualización?"
+         "s": "e",
+         "req": "Fecha de actualización (fecha aprobada DBI)",
+         "note": "Es la fecha aprobada de la DBI (confirmado el 30-nov)."
         },
         {
-         "l": "Valor aprobado DBI",
+         "l": "Suma monto declarado",
          "t": "money",
-         "s": "c",
-         "req": "Valor aprobado DBI",
-         "from": "¿Suma monto declarado?"
+         "s": "e",
+         "req": "Suma monto declarado (valor aprobado DBI)",
+         "note": "Es el valor aprobado de la DBI (confirmado el 30-nov)."
         },
         {
          "l": "Fecha última declaración",
