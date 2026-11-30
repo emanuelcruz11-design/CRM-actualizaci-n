@@ -6,14 +6,14 @@
   "total": {
    "area": "TOTAL",
    "requeridos": 126,
-   "esta": 82,
-   "noesta": 44,
+   "esta": 84,
+   "noesta": 42,
    "noaplica": 7,
-   "avance": 65.08
+   "avance": 66.67
   },
   "conFuncionalidades": {
    "requerimientos": 130,
-   "avance": 63.08
+   "avance": 64.62
   }
  },
  "areas": [
@@ -75,7 +75,11 @@
    "esta": 7,
    "noesta": 4,
    "noaplica": 0,
-   "avance": 63.64
+   "avance": 63.64,
+   "foto": {
+    "src": "assets/img/area-archivo.jpg",
+    "alt": "Archivo físico de expedientes en cajas"
+   }
   },
   {
    "nombre": "RTBF",
@@ -464,12 +468,12 @@
        "estado": "No está"
       },
       {
-       "campo": "Fecha aprobada DBI",
-       "estado": "No está"
+       "campo": "Fecha de actualización (fecha aprobada DBI)",
+       "estado": "Está"
       },
       {
-       "campo": "Valor aprobado DBI",
-       "estado": "No está"
+       "campo": "Suma monto declarado (valor aprobado DBI)",
+       "estado": "Está"
       },
       {
        "campo": "Fecha próxima declaración (DBI)",
@@ -529,10 +533,10 @@
    ],
    "nota": null,
    "requeridos": 42,
-   "esta": 28,
-   "noesta": 14,
+   "esta": 30,
+   "noesta": 12,
    "noaplica": 2,
-   "avance": 66.67
+   "avance": 71.43
   },
   {
    "nombre": "Facturación",
@@ -722,7 +726,11 @@
    "esta": 4,
    "noesta": 6,
    "noaplica": 0,
-   "avance": 40.0
+   "avance": 40.0,
+   "foto": {
+    "src": "assets/img/area-administracion.jpg",
+    "alt": "Reunión de seguimiento de fideicomisos"
+   }
   }
  ],
  "lista": [
@@ -958,11 +966,11 @@
   {
    "grupo": "Cliente",
    "campo": "Código de actividad económica",
-   "estado": "Está",
+   "estado": "Pendiente",
    "areas": [
     "Facturación"
    ],
-   "obs": "Ya existe en Partes › Información fiscal › Actividad económica. Verificar que guarde el código de Hacienda (verificado el 30-nov)."
+   "obs": ""
   },
   {
    "grupo": "Fideicomitente",
@@ -1341,21 +1349,21 @@
   },
   {
    "grupo": "DBI",
-   "campo": "Fecha aprobada DBI",
-   "estado": "Pendiente",
+   "campo": "Fecha de actualización (fecha aprobada DBI)",
+   "estado": "Está",
    "areas": [
     "Fincas"
    ],
-   "obs": "Por confirmar si equivale a Fecha de actualización (CRM)"
+   "obs": "Ya existe en el CRM (Declaración valor fiscal). Antes: Fecha aprobada DBI"
   },
   {
    "grupo": "DBI",
-   "campo": "Valor aprobado DBI",
-   "estado": "Pendiente",
+   "campo": "Suma monto declarado (valor aprobado DBI)",
+   "estado": "Está",
    "areas": [
     "Fincas"
    ],
-   "obs": "Por confirmar si equivale a Suma monto declarado (CRM)"
+   "obs": "Ya existe en el CRM (Declaración valor fiscal). Antes: Valor aprobado DBI"
   },
   {
    "grupo": "DBI",
@@ -1468,20 +1476,20 @@
   {
    "grupo": "Facturación",
    "campo": "Fecha de última factura",
-   "estado": "Está",
+   "estado": "Pendiente",
    "areas": [
     "Facturación"
    ],
-   "obs": "Ya existe en el CRM: fecha de emisión de las facturas del fideicomiso (verificado el 30-nov)."
+   "obs": ""
   },
   {
    "grupo": "Facturación",
    "campo": "Fecha de próxima facturación",
-   "estado": "Está",
+   "estado": "Pendiente",
    "areas": [
     "Facturación"
    ],
-   "obs": "Ya existe en el CRM: próxima fecha de cobro del cronograma de facturación (verificado el 30-nov)."
+   "obs": ""
   },
   {
    "grupo": "Facturación",
@@ -1635,7 +1643,7 @@
   },
   {
    "tema": "Declaración de Bienes Inmuebles (DBI)",
-   "detalle": "El CRM ya tiene fecha de presentación, fecha próxima y última declaración, documento adjunto y frecuencia. Última gestión, Mediante y la fecha de presentación de Fincas son campos nuevos."
+   "detalle": "El CRM ya tiene fecha de presentación, fecha de actualización (fecha aprobada), fecha próxima y última declaración, documento adjunto, frecuencia y suma monto declarado (valor aprobado). Última gestión, Mediante y la fecha de presentación de Fincas son campos nuevos."
   },
   {
    "tema": "Administración de fideicomisos",
@@ -1679,8 +1687,6 @@
   "Notificación a clientes.",
   "Tareas.",
   "Archivo de pendientes a Manuel.",
-  "Información que se va a cargar: todo lo nuevo y lo terminado.",
-  "Confirmar si el \"Valor aprobado DBI\" equivale a la \"Suma monto declarado\" del CRM.",
-  "Confirmar si la \"Fecha aprobada DBI\" equivale a la \"Fecha de actualización\" del CRM."
+  "Información que se va a cargar: todo lo nuevo y lo terminado."
  ]
 }

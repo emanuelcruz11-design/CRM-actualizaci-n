@@ -161,13 +161,14 @@
     const a = D.areas[i];
     let h = `<div class="area-head">${ring(a.avance)}
       <div><div style="font-size:20px;font-weight:700;color:#17324d">${pct(a.avance)} de avance</div>
-      <strong>${a.esta}</strong> en el CRM · <strong>${a.noesta}</strong> pendientes · <strong>${a.noaplica}</strong> no aplican <span class="muted">(${a.requeridos} requeridos)</span></div></div><div class="groups">`;
+      <strong>${a.esta}</strong> en el CRM · <strong>${a.noesta}</strong> pendientes · <strong>${a.noaplica}</strong> no aplican <span class="muted">(${a.requeridos} requeridos)</span></div></div>${a.foto ? '<div class="area-wrap">' : ''}<div class="groups${a.foto ? ' one' : ''}">`;
     a.grupos.forEach(g => {
       h += `<div class="card"><h3 class="card-title" style="margin-bottom:10px">${esc(g.nombre)}</h3><table class="t compact"><tbody>${g.campos.map(c => `<tr><td>${esc(c.campo)}</td><td class="n">${badge(c.estado)}</td></tr>`).join('')}</tbody></table></div>`;
     });
     if (a.funcionalidades) h += `<div class="card"><h3 class="card-title" style="margin-bottom:10px">Funcionalidades pendientes</h3><table class="t compact"><tbody>${a.funcionalidades.map(f => `<tr><td>${esc(f)}</td><td class="n">${badge('Pendiente')}</td></tr>`).join('')}</tbody></table></div>`;
     if (a.reglas) h += `<div class="card"><h3 class="card-title" style="margin-bottom:10px">Reglas de actualización</h3><table class="t compact"><tbody>${a.reglas.map(r => `<tr><td>${esc(r.clasificacion)}</td><td class="n">${esc(r.periodicidad)}</td></tr>`).join('')}</tbody></table></div>`;
     h += '</div>';
+    if (a.foto) h += `<figure class="area-photo"><img src="${esc(a.foto.src)}" alt="${esc(a.foto.alt)}" loading="lazy"></figure></div>`;
     if (a.nota) h += `<p class="note">${esc(a.nota)}</p>`;
     $('#area-body').innerHTML = h;
   }

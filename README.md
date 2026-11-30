@@ -9,8 +9,7 @@ Sitio web estático para presentar a la gerencia el avance de la validación de 
 - **Por área:** detalle de Archivo, RTBF, Oficialía de Cumplimiento, Administración de Fincas y Facturación.
 - **Lista definitiva:** campos unificados con filtros por estado, grupo y área, y búsqueda.
 - **Prioridades**, **aclaraciones**, **temas por definir** y **glosario**.
-- Descarga del reporte en Word y de la lista definitiva en Excel (incluye la **versión 2 COFINSA**, mapeada al CRM).
-- **Propuesta CRM** (`propuesta/`): prototipo navegable con la misma estructura del CRM (Lovable) y los campos que faltan ya incorporados. Cada campo se marca como Existente, Renombrar, Nuevo o Por confirmar, y enlaza con su requerimiento de la lista definitiva. Incluye un **Resumen para Savvy** imprimible.
+- Descarga del reporte en Word y de la lista definitiva en Excel.
 
 ## Estructura
 
@@ -19,16 +18,12 @@ index.html                 Página principal
 assets/styles.css          Estilos
 assets/app.js              Lógica (lee data/crm.json)
 data/crm.json              Todos los datos del sitio
-data/propuesta.json        Formularios de la propuesta (módulos, pasos y campos)
-propuesta/                 Módulo Propuesta CRM (index.html, propuesta.css, propuesta.js)
 assets/img/                Logos de CrediBanJo y COFINSA
 descargas/                 Reporte Word y lista Excel
 render.yaml                Configuración de Render
 ```
 
 Para actualizar cifras o campos basta con editar `data/crm.json` y volver a subir el cambio: Render publica automáticamente.
-
-Para cambiar la propuesta se edita `data/propuesta.json`. Cada campo lleva `l` (nombre), `t` (tipo: text, select, date, number, money, textarea, yesno, file, parties, readonly, calc), `s` (estado: `e` existente, `r` renombrar, `n` nuevo, `c` por confirmar), `req` (nombre exacto del campo en la lista definitiva), y opcionalmente `from` (nombre actual en el CRM), `note`, `opts` y `ph`.
 
 ## Publicar
 
