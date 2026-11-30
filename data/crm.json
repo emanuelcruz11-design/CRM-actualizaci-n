@@ -1,7 +1,7 @@
 {
  "titulo": "Reporte de validación de requerimientos del CRM",
  "empresas": "COFIN S.A. y CREDIBANJO S.A.",
- "corte": "29 de noviembre de 2026",
+ "corte": "30 de noviembre de 2026",
  "reporte": {
   "total": {
    "area": "TOTAL",
@@ -56,7 +56,7 @@
        "estado": "No está"
       },
       {
-       "campo": "Fideicomisos activos / Informes mensuales",
+       "campo": "Ejecutivo/a del fideicomiso",
        "estado": "No está"
       },
       {
@@ -793,9 +793,10 @@
    "campo": "Ejecutivo/a del fideicomiso",
    "estado": "Pendiente",
    "areas": [
+    "Archivo",
     "Facturación"
    ],
-   "obs": "Facturación: Encargado administrativo"
+   "obs": "Archivo: Fideicomisos activos / Informes mensuales; Facturación: Encargado administrativo"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -803,15 +804,6 @@
    "estado": "Pendiente",
    "areas": [
     "RTBF"
-   ],
-   "obs": ""
-  },
-  {
-   "grupo": "Datos del fideicomiso",
-   "campo": "Fideicomisos activos / Informes mensuales",
-   "estado": "Pendiente",
-   "areas": [
-    "Archivo"
    ],
    "obs": ""
   },
@@ -1533,7 +1525,7 @@
   },
   {
    "tema": "Ejecutivo/a del fideicomiso",
-   "detalle": "El \"Encargado administrativo\" de Facturación se llamará Ejecutivo/a del fideicomiso."
+   "detalle": "El \"Encargado administrativo\" de Facturación y el campo \"Fideicomisos activos / Informes mensuales\" de Archivo son el mismo dato: Ejecutivo/a del fideicomiso."
   },
   {
    "tema": "Tipo de facturación",
