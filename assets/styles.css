@@ -164,7 +164,7 @@ details.na summary{cursor:pointer;color:var(--accent);font-size:14px;margin-bott
 
 /* Carrusel */
 .area-photo.car{position:relative}
-.area-photo.car img{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.area-photo.car img{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
 .area-photo.car img.on{opacity:1}
 .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--navy);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25);opacity:0;transition:opacity .2s}
 .area-photo.car:hover .car-btn,.car-btn:focus-visible{opacity:1}
@@ -174,3 +174,5 @@ details.na summary{cursor:pointer;color:var(--accent);font-size:14px;margin-bott
 .car-dots button.on{background:#fff;width:22px;border-radius:5px}
 @media (hover:none){.car-btn{opacity:1}}
 @media (max-width:760px){.area-photo.car{min-height:220px}}
+
+@media (prefers-reduced-motion: reduce){.area-photo.car img{transition:none}}

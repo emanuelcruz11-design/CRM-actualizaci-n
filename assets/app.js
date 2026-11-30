@@ -174,14 +174,13 @@
     if (!fig) return;
     const imgs = [...fig.querySelectorAll('img')], dots = [...fig.querySelectorAll('.car-dots button')];
     if (imgs.length < 2) return;
-    let k = 0, paused = false;
+    let k = 0;
     const go = n => { k = (n + imgs.length) % imgs.length; imgs.forEach((im, j) => im.classList.toggle('on', j === k)); dots.forEach((d, j) => d.classList.toggle('on', j === k)); };
-    fig.querySelector('.prev').addEventListener('click', () => go(k - 1));
-    fig.querySelector('.next').addEventListener('click', () => go(k + 1));
-    dots.forEach(d => d.addEventListener('click', () => go(+d.dataset.k)));
-    fig.addEventListener('mouseenter', () => paused = true);
-    fig.addEventListener('mouseleave', () => paused = false);
-    if (!reduceMotion) carTimer = setInterval(() => { if (!paused && !document.hidden) go(k + 1); }, 4500);
+    const tick = () => { clearInterval(carTimer); carTimer = setInterval(() => { if (!document.hidden) go(k + 1); }, 2000); };
+    fig.querySelector('.prev').addEventListener('click', () => { go(k - 1); tick(); });
+    fig.querySelector('.next').addEventListener('click', () => { go(k + 1); tick(); });
+    dots.forEach(d => d.addEventListener('click', () => { go(+d.dataset.k); tick(); }));
+    tick();
   }
   function showArea(i) {
     [...tabs.children].forEach((b, j) => b.setAttribute('aria-selected', i === j));
