@@ -124,7 +124,7 @@
 
   // ---------- Mapa de datos compartidos ----------
   (function mapa() {
-    const areaOrder = ['Archivo', 'RTBF', 'Cumplimiento', 'Fincas', 'Facturación'];
+    const areaOrder = ['Archivo', 'RTBF', 'Cumplimiento', 'Fincas', 'Facturación', 'Administración'];
     const rows = [...comp].sort((a, b) => b.areas.length - a.areas.length || (isOk(a) ? 0 : 1) - (isOk(b) ? 0 : 1));
     $('#mapa-sub').textContent = `${rows.length} datos que usan dos o más áreas. Cada punto es un área que necesita el dato; el color dice si ya está en el CRM.`;
     $('#legend-mapa').innerHTML = legendHTML(true);

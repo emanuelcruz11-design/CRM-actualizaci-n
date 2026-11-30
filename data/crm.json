@@ -5,15 +5,15 @@
  "reporte": {
   "total": {
    "area": "TOTAL",
-   "requeridos": 116,
-   "esta": 76,
-   "noesta": 40,
+   "requeridos": 126,
+   "esta": 80,
+   "noesta": 46,
    "noaplica": 7,
-   "avance": 65.52
+   "avance": 63.49
   },
   "conFuncionalidades": {
-   "requerimientos": 120,
-   "avance": 63.33
+   "requerimientos": 130,
+   "avance": 61.54
   }
  },
  "areas": [
@@ -667,6 +667,62 @@
    "noesta": 11,
    "noaplica": 5,
    "avance": 50.0
+  },
+  {
+   "nombre": "Administración de fideicomisos",
+   "grupos": [
+    {
+     "nombre": "Control de fideicomisos",
+     "campos": [
+      {
+       "campo": "Nombre del fideicomiso",
+       "estado": "Está"
+      },
+      {
+       "campo": "N° Expediente (código del fideicomiso CF, CB)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Estado del fideicomiso (status contrato)",
+       "estado": "Está"
+      },
+      {
+       "campo": "Fiduciaria",
+       "estado": "Está"
+      },
+      {
+       "campo": "Ejecutivo/a del fideicomiso",
+       "estado": "No está"
+      },
+      {
+       "campo": "Manejo de efectivo (sí / no)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Comentarios de estado",
+       "estado": "No está"
+      },
+      {
+       "campo": "Asignación de cédula jurídica",
+       "estado": "No está"
+      },
+      {
+       "campo": "Apertura de cuentas bancarias (sí / no)",
+       "estado": "No está"
+      },
+      {
+       "campo": "Estado del RTBF",
+       "estado": "No está"
+      }
+     ]
+    }
+   ],
+   "nota": "Fuente: lista de administración de fideicomisos. El estado del contrato se maneja en dos campos: el estado que ya existe en el CRM y los comentarios de estado (por ejemplo, proceso concursal).",
+   "requeridos": 10,
+   "esta": 4,
+   "noesta": 6,
+   "noaplica": 0,
+   "avance": 40.0
   }
  ],
  "lista": [
@@ -678,7 +734,8 @@
     "Archivo",
     "RTBF",
     "Fincas",
-    "Facturación"
+    "Facturación",
+    "Administración"
    ],
    "obs": ""
   },
@@ -689,9 +746,10 @@
    "areas": [
     "Archivo",
     "Cumplimiento",
-    "Facturación"
+    "Facturación",
+    "Administración"
    ],
-   "obs": "Mismo código: Cumplimiento lo llama Código del fideicomiso"
+   "obs": "Mismo código: Cumplimiento lo llama Código del fideicomiso. Administración: N° Expediente"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -714,13 +772,23 @@
   },
   {
    "grupo": "Datos del fideicomiso",
-   "campo": "Estado del fideicomiso (activo / terminado)",
+   "campo": "Estado del fideicomiso",
    "estado": "Está",
    "areas": [
     "Archivo",
-    "Facturación"
+    "Facturación",
+    "Administración"
    ],
-   "obs": "Archivo: Expedientes terminados"
+   "obs": "Archivo: Expedientes terminados. Administración: Status contrato"
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Comentarios de estado",
+   "estado": "Pendiente",
+   "areas": [
+    "Administración"
+   ],
+   "obs": "Campo nuevo: detalle del estado del contrato (por ejemplo proceso concursal, stand by, trámite de firma)"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -732,6 +800,15 @@
     "Facturación"
    ],
    "obs": ""
+  },
+  {
+   "grupo": "Datos del fideicomiso",
+   "campo": "Apertura de cuentas bancarias (sí / no)",
+   "estado": "Pendiente",
+   "areas": [
+    "Administración"
+   ],
+   "obs": "Campo nuevo"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -766,9 +843,10 @@
    "estado": "Pendiente",
    "areas": [
     "Archivo",
-    "RTBF"
+    "RTBF",
+    "Administración"
    ],
-   "obs": "Cédula que asigna el Banco Central para el RTBF. Archivo: Cédula jurídica; RTBF: Número de cédula del fideicomiso"
+   "obs": "Cédula que asigna el Banco Central para el RTBF. Archivo: Cédula jurídica; RTBF: Número de cédula del fideicomiso. Administración: Asignación de cédula jurídica"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -794,9 +872,10 @@
    "estado": "Pendiente",
    "areas": [
     "Archivo",
-    "Facturación"
+    "Facturación",
+    "Administración"
    ],
-   "obs": "Archivo: Fideicomisos activos / Informes mensuales; Facturación: Encargado administrativo"
+   "obs": "Archivo: Fideicomisos activos / Informes mensuales; Facturación: Encargado administrativo. Administración: Ejecutivo"
   },
   {
    "grupo": "Datos del fideicomiso",
@@ -965,9 +1044,10 @@
    "estado": "Está",
    "areas": [
     "RTBF",
-    "Fincas"
+    "Fincas",
+    "Administración"
    ],
-   "obs": "Fincas: Fiduciaria"
+   "obs": "Fincas: Fiduciaria. Administración: Fiduciaria (COFIN, CREDIBANJO, INBASA, OTRA)"
   },
   {
    "grupo": "Fiduciario",
@@ -1025,13 +1105,23 @@
    "obs": "La declaración se presenta todos los años en abril"
   },
   {
+   "grupo": "RTBF",
+   "campo": "Estado del RTBF",
+   "estado": "Pendiente",
+   "areas": [
+    "Administración"
+   ],
+   "obs": "Campo nuevo en la sección de Administración. Valores: Inscrito y al día, Se amplía plazo y se declara, Asignar nueva cédula jurídica, Por revisar, No aplica"
+  },
+  {
    "grupo": "Cumplimiento",
    "campo": "Manejo de efectivo (sí / no)",
    "estado": "Pendiente",
    "areas": [
-    "Cumplimiento"
+    "Cumplimiento",
+    "Administración"
    ],
-   "obs": ""
+   "obs": "Administración: Manejo de efectivo"
   },
   {
    "grupo": "Cumplimiento",
@@ -1546,6 +1636,10 @@
   {
    "tema": "Declaración de Bienes Inmuebles (DBI)",
    "detalle": "El CRM ya tiene fecha de presentación, fecha próxima y última declaración, documento adjunto y frecuencia. Última gestión, Mediante y la fecha de presentación de Fincas son campos nuevos."
+  },
+  {
+   "tema": "Administración de fideicomisos",
+   "detalle": "Se incorporó la lista de Administración. El estado del contrato usa el Estado que ya existe en el CRM más un campo nuevo de comentarios de estado. El estado del RTBF y la apertura de cuentas bancarias son campos nuevos."
   }
  ],
  "glosario": [
