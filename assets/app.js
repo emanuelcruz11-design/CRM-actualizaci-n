@@ -156,21 +156,49 @@
       <circle cx="42" cy="42" r="${r}" fill="none" stroke="${C.ok}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${c * p / 100} ${c}" transform="rotate(-90 42 42)"/>
       <text x="42" y="47" text-anchor="middle" font-size="16" font-weight="700" fill="#17324d">${Math.round(p)}%</text></svg>`;
   }
+  // ---------- Carrusel de fotos por área ----------
+  const fotosDe = a => a.fotos || (a.foto ? [a.foto] : []);
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let carTimer = null;
+  function carrusel(fs) {
+    const many = fs.length > 1;
+    return `<figure class="area-photo car" aria-roledescription="carrusel">` +
+      fs.map((f, k) => `<img src="${esc(f.src)}" alt="${esc(f.alt)}" class="${k === 0 ? 'on' : ''}"${f.pos ? ` style="object-position:${esc(f.pos)}"` : ''} ${k ? 'loading="lazy"' : ''}>`).join('') +
+      (many ? `<button type="button" class="car-btn prev" aria-label="Foto anterior">‹</button><button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+        <div class="car-dots">${fs.map((f, k) => `<button type="button" class="${k === 0 ? 'on' : ''}" data-k="${k}" aria-label="Foto ${k + 1} de ${fs.length}"></button>`).join('')}</div>` : '') +
+      `</figure>`;
+  }
+  function startCarrusel() {
+    clearInterval(carTimer);
+    const fig = document.querySelector('#area-body .car');
+    if (!fig) return;
+    const imgs = [...fig.querySelectorAll('img')], dots = [...fig.querySelectorAll('.car-dots button')];
+    if (imgs.length < 2) return;
+    let k = 0, paused = false;
+    const go = n => { k = (n + imgs.length) % imgs.length; imgs.forEach((im, j) => im.classList.toggle('on', j === k)); dots.forEach((d, j) => d.classList.toggle('on', j === k)); };
+    fig.querySelector('.prev').addEventListener('click', () => go(k - 1));
+    fig.querySelector('.next').addEventListener('click', () => go(k + 1));
+    dots.forEach(d => d.addEventListener('click', () => go(+d.dataset.k)));
+    fig.addEventListener('mouseenter', () => paused = true);
+    fig.addEventListener('mouseleave', () => paused = false);
+    if (!reduceMotion) carTimer = setInterval(() => { if (!paused && !document.hidden) go(k + 1); }, 4500);
+  }
   function showArea(i) {
     [...tabs.children].forEach((b, j) => b.setAttribute('aria-selected', i === j));
     const a = D.areas[i];
     let h = `<div class="area-head">${ring(a.avance)}
       <div><div style="font-size:20px;font-weight:700;color:#17324d">${pct(a.avance)} de avance</div>
-      <strong>${a.esta}</strong> en el CRM · <strong>${a.noesta}</strong> pendientes · <strong>${a.noaplica}</strong> no aplican <span class="muted">(${a.requeridos} requeridos)</span></div></div>${a.foto ? '<div class="area-wrap">' : ''}<div class="groups${a.foto ? ' one' : ''}">`;
+      <strong>${a.esta}</strong> en el CRM · <strong>${a.noesta}</strong> pendientes · <strong>${a.noaplica}</strong> no aplican <span class="muted">(${a.requeridos} requeridos)</span></div></div>${fotosDe(a).length ? '<div class="area-wrap">' : ''}<div class="groups${fotosDe(a).length ? ' one' : ''}">`;
     a.grupos.forEach(g => {
       h += `<div class="card"><h3 class="card-title" style="margin-bottom:10px">${esc(g.nombre)}</h3><table class="t compact"><tbody>${g.campos.map(c => `<tr><td>${esc(c.campo)}</td><td class="n">${badge(c.estado)}</td></tr>`).join('')}</tbody></table></div>`;
     });
     if (a.funcionalidades) h += `<div class="card"><h3 class="card-title" style="margin-bottom:10px">Funcionalidades pendientes</h3><table class="t compact"><tbody>${a.funcionalidades.map(f => `<tr><td>${esc(f)}</td><td class="n">${badge('Pendiente')}</td></tr>`).join('')}</tbody></table></div>`;
     if (a.reglas) h += `<div class="card"><h3 class="card-title" style="margin-bottom:10px">Reglas de actualización</h3><table class="t compact"><tbody>${a.reglas.map(r => `<tr><td>${esc(r.clasificacion)}</td><td class="n">${esc(r.periodicidad)}</td></tr>`).join('')}</tbody></table></div>`;
     h += '</div>';
-    if (a.foto) h += `<figure class="area-photo"><img src="${esc(a.foto.src)}" alt="${esc(a.foto.alt)}" loading="lazy"></figure></div>`;
+    if (fotosDe(a).length) h += carrusel(fotosDe(a)) + '</div>';
     if (a.nota) h += `<p class="note">${esc(a.nota)}</p>`;
     $('#area-body').innerHTML = h;
+    startCarrusel();
   }
   tabs.innerHTML = D.areas.map((a, i) => `<button role="tab" data-i="${i}">${esc(a.nombre)}</button>`).join('');
   tabs.addEventListener('click', e => { if (e.target.dataset.i) showArea(+e.target.dataset.i); });

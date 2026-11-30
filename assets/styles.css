@@ -161,3 +161,16 @@ details.na summary{cursor:pointer;color:var(--accent);font-size:14px;margin-bott
 .area-photo{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);min-height:260px;background:#e9eef3}
 .area-photo img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){.area-wrap{grid-template-columns:1fr}.area-photo{min-height:200px;max-height:240px}}
+
+/* Carrusel */
+.area-photo.car{position:relative}
+.area-photo.car img{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.area-photo.car img.on{opacity:1}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--navy);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25);opacity:0;transition:opacity .2s}
+.area-photo.car:hover .car-btn,.car-btn:focus-visible{opacity:1}
+.car-btn.prev{left:10px}.car-btn.next{right:10px}
+.car-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px}
+.car-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.6);cursor:pointer;box-shadow:0 0 2px rgba(0,0,0,.4)}
+.car-dots button.on{background:#fff;width:22px;border-radius:5px}
+@media (hover:none){.car-btn{opacity:1}}
+@media (max-width:760px){.area-photo.car{min-height:220px}}

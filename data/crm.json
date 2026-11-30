@@ -76,10 +76,29 @@
    "noesta": 4,
    "noaplica": 0,
    "avance": 63.64,
-   "foto": {
-    "src": "assets/img/area-archivo.jpg",
-    "alt": "Archivo físico de expedientes en cajas"
-   }
+   "fotos": [
+    {
+     "src": "assets/img/area-archivo.jpg",
+     "alt": "Archivo físico de expedientes en cajas"
+    },
+    {
+     "src": "assets/img/area-archivo-2.jpg",
+     "alt": "Carpetas de contratos y documentos junto a un archivo digital"
+    },
+    {
+     "src": "assets/img/area-archivo-3.jpg",
+     "alt": "Digitalización de expedientes en el escáner",
+     "pos": "center 25%"
+    },
+    {
+     "src": "assets/img/area-archivo-4.jpg",
+     "alt": "Del archivo físico a la consulta digital"
+    },
+    {
+     "src": "assets/img/area-archivo-5.jpg",
+     "alt": "Del papel a los documentos organizados en el sistema"
+    }
+   ]
   },
   {
    "nombre": "RTBF",
@@ -727,10 +746,46 @@
    "noesta": 6,
    "noaplica": 0,
    "avance": 40.0,
-   "foto": {
-    "src": "assets/img/area-administracion.jpg",
-    "alt": "Reunión de seguimiento de fideicomisos"
-   }
+   "fotos": [
+    {
+     "src": "assets/img/area-administracion.jpg",
+     "alt": "Reunión de seguimiento de fideicomisos"
+    },
+    {
+     "src": "assets/img/area-administracion-3.jpg",
+     "alt": "Gestión de expedientes en el sistema"
+    },
+    {
+     "src": "assets/img/area-administracion-5.jpg",
+     "alt": "Reunión de revisión de expedientes"
+    },
+    {
+     "src": "assets/img/area-administracion-2.jpg",
+     "alt": "Revisión de indicadores del portafolio"
+    },
+    {
+     "src": "assets/img/area-administracion-6.jpg",
+     "alt": "Revisión de documentos con el cliente",
+     "pos": "center 35%"
+    },
+    {
+     "src": "assets/img/crm-fideicomisos.jpg",
+     "alt": "El CRM de fideicomisos en uso"
+    },
+    {
+     "src": "assets/img/area-administracion-7.jpg",
+     "alt": "Reunión de comité"
+    },
+    {
+     "src": "assets/img/area-administracion-4.jpg",
+     "alt": "Revisión de expedientes junto al sistema"
+    },
+    {
+     "src": "assets/img/area-administracion-8.jpg",
+     "alt": "Revisión de contrato en equipo",
+     "pos": "center 65%"
+    }
+   ]
   }
  ],
  "lista": [
